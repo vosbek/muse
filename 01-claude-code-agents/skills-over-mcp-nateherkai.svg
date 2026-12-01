@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+<rect width="1200" height="760" fill="#0f172a"/>
+<text x="60" y="70" font-family="Arial, sans-serif" font-size="40" font-weight="bold" fill="#f8fafc">Skills over MCP: tools now teach Claude</text>
+<text x="60" y="105" font-family="Arial, sans-serif" font-size="20" fill="#94a3b8">Anthropic, Nov 24 2026 - public beta in Claude and Claude Code</text>
+<rect x="60" y="140" width="330" height="180" rx="14" fill="#1e293b"/>
+<text x="85" y="185" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#38bdf8">TOOLS</text>
+<text x="85" y="220" font-family="Arial, sans-serif" font-size="18" fill="#e2e8f0">What a server can do</text>
+<text x="85" y="250" font-family="Arial, sans-serif" font-size="18" fill="#e2e8f0">Functions Claude calls</text>
+<text x="85" y="280" font-family="Arial, sans-serif" font-size="18" fill="#94a3b8">Access, not know-how</text>
+<rect x="435" y="140" width="330" height="180" rx="14" fill="#164e63"/>
+<text x="460" y="185" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#22d3ee">SKILLS</text>
+<text x="460" y="220" font-family="Arial, sans-serif" font-size="18" fill="#e2e8f0">How to do the job well</text>
+<text x="460" y="250" font-family="Arial, sans-serif" font-size="18" fill="#e2e8f0">SKILL.md + files, shipped</text>
+<text x="460" y="280" font-family="Arial, sans-serif" font-size="18" fill="#a5f3fc">with the server, auto-updated</text>
+<rect x="810" y="140" width="330" height="180" rx="14" fill="#1e293b"/>
+<text x="835" y="185" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#38bdf8">RESOURCES</text>
+<text x="835" y="220" font-family="Arial, sans-serif" font-size="18" fill="#e2e8f0">Context Claude pulls in</text>
+<text x="835" y="250" font-family="Arial, sans-serif" font-size="18" fill="#e2e8f0">Data and documents</text>
+<text x="835" y="280" font-family="Arial, sans-serif" font-size="18" fill="#94a3b8">Loaded on demand</text>
+<rect x="60" y="360" width="1080" height="120" rx="14" fill="#14532d"/>
+<text x="85" y="405" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#4ade80">TASKS + ELICITATION - generally available</text>
+<text x="85" y="440" font-family="Arial, sans-serif" font-size="18" fill="#e2e8f0">Long jobs run in the background; the server can pause and ask you a question mid-job</text>
+<rect x="60" y="510" width="1080" height="110" rx="14" fill="#1e293b"/>
+<text x="85" y="555" font-family="Arial, sans-serif" font-size="20" fill="#e2e8f0">Availability: Pro / Max / Ultra on by default - Team after admin opt-in - Enterprise coming soon</text>
+<text x="85" y="590" font-family="Arial, sans-serif" font-size="18" fill="#94a3b8">Early skills: Shopify store design, HubSpot onboarding, Atlassian Jira context</text>
+<text x="60" y="690" font-family="Arial, sans-serif" font-size="18" fill="#94a3b8">Skills load only when needed - context stays lean. File Uploads rolling out soon.</text>
+</svg>
