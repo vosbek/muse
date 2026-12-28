@@ -26,6 +26,10 @@ Start with [COMBINED.md](COMBINED.md) — the cross-cutting patterns across all 
 
 Or start with the [90 Gen AI Concepts map](gen-ai-concepts-map.md) — the interview-ordered curriculum (LLM fundamentals → context/RAG → agents/MCP/judges → evals/security/fine-tuning → inference/serving) with playbook articles filed under each section; new pieces land under their section as they come.
 
+## Links knowledge repository
+
+`links.json` holds every tool, repo and site collected Oct-Dec 2026 (333 items, 10 categories, with source, date and score where one exists). The searchable site page is at https://vosbek.github.io/muse/p/links/ - filter by category, sort by name/date/score. Items with no confirmed URL are kept with `url: null` and marked unverified rather than guessed.
+
 ## How to use it
 
 **Adding a skill (Step 1):** copy `templates/skill-card.md`, fill it in, file it under the right topic. One skill per file, always with a source link back to the reel.

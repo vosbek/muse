@@ -1,0 +1,5190 @@
+{
+ "generated": "2026-12-27",
+ "count": 333,
+ "items": [
+  {
+   "name": "addyosmani/factory",
+   "url": "https://github.com/addyosmani/factory",
+   "desc": "Reference software factory for Claude Code/Codex: triages issues, picks safe tasks, verifies, opens draft PR, never merges",
+   "category": "Agents & harnesses",
+   "source": "Repo identification ask",
+   "date": "2026-12-25",
+   "score": null,
+   "tags": [
+    "software-factory",
+    "github"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "adithya-s-k/fineenvs",
+   "url": "https://github.com/adithya-s-k/fineenvs",
+   "desc": "Fine-grained environments from the multi-harness RL study.",
+   "category": "Agents & harnesses",
+   "source": "playbook 01-claude-code-agents",
+   "date": null,
+   "score": null,
+   "tags": [
+    "rl",
+    "environments"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "andrewyng/openworker",
+   "url": "https://github.com/andrewyng/openworker",
+   "desc": "Andrew Ng's local personal assistant; persistent agent that works with you through the day",
+   "category": "Agents & harnesses",
+   "source": "@artofthepossible.ai 7 fastest-growing AI tools reel (Dec 17)",
+   "date": "2026-12-19",
+   "score": 8.0,
+   "tags": [
+    "assistant",
+    "github",
+    "github-repo",
+    "local"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "APM (Microsoft)",
+   "url": "https://microsoft.github.io/apm/",
+   "desc": "Agent package management tooling from Microsoft (link collection in 08).",
+   "category": "Agents & harnesses",
+   "source": "playbook 08-tools-apis",
+   "date": null,
+   "score": null,
+   "tags": [
+    "packages",
+    "agents"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "browser-use/jev-ultrafast",
+   "url": "https://github.com/browser-use/jev-ultrafast",
+   "desc": "Browser agent using Jev-style decisions instead of generation (16.6k stars, MIT).",
+   "category": "Agents & harnesses",
+   "source": "playbook 02-jev-context-economics",
+   "date": "2026-10-09",
+   "score": null,
+   "tags": [
+    "browser-agent",
+    "github-repo",
+    "jev"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "can1357/oh-my-pi",
+   "url": "https://github.com/can1357/oh-my-pi",
+   "desc": "oh-my-pi: Pi fork/ecosystem harness (29k stars).",
+   "category": "Agents & harnesses",
+   "source": "deep-dives/pi-harness",
+   "date": null,
+   "score": null,
+   "tags": [
+    "harness"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "Cloudflare Code Mode",
+   "url": "https://blog.cloudflare.com/code-mode/",
+   "desc": "Tools as TypeScript API, one run_code tool in sandbox; Anthropic pattern 150k to 2k tokens cited",
+   "category": "Agents & harnesses",
+   "source": "@saurabhs.builds reel blog link",
+   "date": "2026-10-23",
+   "score": null,
+   "tags": [
+    "mcp",
+    "context"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Composio MCP Gateway",
+   "url": "https://composio.dev/mcp-gateway",
+   "desc": "MCP gateway/tool-router from 'Dashboards Are Dead' talk; agent-native alternative to dashboards",
+   "category": "Agents & harnesses",
+   "source": "deep-dives/dashboards-are-dead",
+   "date": "2026-10-04",
+   "score": null,
+   "tags": [
+    "gateway",
+    "mcp"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "deepseek-ai/deepseek-harness",
+   "url": "https://github.com/deepseek-ai/deepseek-harness",
+   "desc": "\"Everything is a Plugin\" \u2014 a runtime that turns models into agents through a plugin architecture.",
+   "category": "Agents & harnesses",
+   "source": "playbook github-repos \u2014 Sep 25 \u2014 @entrenology \"5 open-source AI projects exploding\" (Entrenology)",
+   "date": "2026-09-25",
+   "score": 8.0,
+   "tags": [
+    "agent",
+    "github",
+    "github-repo",
+    "harness",
+    "scored"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "earendil-works/pi",
+   "url": "https://github.com/earendil-works/pi",
+   "desc": "Pi: minimal terminal-first open-source coding agent/harness (114k+ stars, MIT).",
+   "category": "Agents & harnesses",
+   "source": "deep-dives/pi-harness",
+   "date": null,
+   "score": null,
+   "tags": [
+    "harness",
+    "coding-agent"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "eyaltoledano/claude-task-master",
+   "url": "https://github.com/eyaltoledano/claude-task-master",
+   "desc": "AI task management for coding agents \u2014 PRD in, decomposed task list out, then it walks the agent through tasks one by one with status tracking.",
+   "category": "Agents & harnesses",
+   "source": "playbook github-repos \u2014 Oct 11 \u2014 @seymourofdevin reel: free GitHub tools that replace paid AI subscriptions",
+   "date": "2026-10-11",
+   "score": 6.0,
+   "tags": [
+    "agent",
+    "github",
+    "github-repo",
+    "scored",
+    "tasks"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "FastMCP",
+   "url": "https://github.com/PrefectHQ/fastmcp",
+   "desc": "MCP server framework used in local MCP-gateway rebuild (5 servers, 19 tools)",
+   "category": "Agents & harnesses",
+   "source": "@datasciencebrain MCP gateway carousel",
+   "date": "2026-11-12",
+   "score": null,
+   "tags": [
+    "mcp"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "FlashDrive",
+   "url": "https://flashdrive.com/",
+   "desc": "Files for agents",
+   "category": "Agents & harnesses",
+   "source": "@taayjus 30 tools reel",
+   "date": "2026-12-27",
+   "score": null,
+   "tags": [
+    "run-agents",
+    "files",
+    "url-unverified"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "github/spec-kit",
+   "url": "https://github.com/github/spec-kit",
+   "desc": "GitHub's spec-driven development toolkit \u2014 specify \u2192 plan \u2192 tasks, then the agent builds.",
+   "category": "Agents & harnesses",
+   "source": "playbook github-repos \u2014 Oct 11 \u2014 @seymourofdevin reel: free GitHub tools that replace paid AI subscriptions",
+   "date": "2026-10-11",
+   "score": 8.5,
+   "tags": [
+    "agent",
+    "github",
+    "github-repo",
+    "scored",
+    "spec-driven"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "githubsignals/SystemOneHarness",
+   "url": "https://github.com/githubsignals/SystemOneHarness",
+   "desc": "Local harness for Jev/System One decision models: strict action menu, confidence tracking, refuses when unsure",
+   "category": "Agents & harnesses",
+   "source": "Instagram reel Matt shared",
+   "date": "2026-10-06",
+   "score": 8.0,
+   "tags": [
+    "jev",
+    "harness",
+    "local-first",
+    "github-repo"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Google Antigravity CLI (agy)",
+   "url": null,
+   "desc": "Required signed-in CLI for helium-3d-composer-studio clone (Antigravity access needed)",
+   "category": "Agents & harnesses",
+   "source": "Gemini Helium disco demo follow-up",
+   "date": "2026-12-21",
+   "score": null,
+   "tags": [
+    "cli",
+    "url-unverified"
+   ],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "Harbor",
+   "url": null,
+   "desc": "Harness/eval runner in HF multi-harness RL stack",
+   "category": "Agents & harnesses",
+   "source": "HF multi-harness RL guide",
+   "date": "2026-10-12",
+   "score": null,
+   "tags": [
+    "rl"
+   ],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "HarnessRouter",
+   "url": "https://github.com/harnessrouter/harnessrouter",
+   "desc": "One API across coding agents",
+   "category": "Agents & harnesses",
+   "source": "@taayjus 30 tools reel",
+   "date": "2026-12-27",
+   "score": null,
+   "tags": [
+    "run-agents",
+    "api",
+    "url-unverified"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "huggingface/openenv",
+   "url": "https://github.com/huggingface/openenv",
+   "desc": "OpenEnv environments underlying the multi-harness RL study.",
+   "category": "Agents & harnesses",
+   "source": "playbook 01-claude-code-agents",
+   "date": null,
+   "score": null,
+   "tags": [
+    "rl",
+    "environments"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "huggingface/smolagents",
+   "url": "https://github.com/huggingface/smolagents",
+   "desc": "Minimal agent library: a real local agent in ~44 lines with open models.",
+   "category": "Agents & harnesses",
+   "source": "playbook 08-tools-apis",
+   "date": null,
+   "score": null,
+   "tags": [
+    "local",
+    "agents"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "karpathy/autoresearch",
+   "url": "https://github.com/karpathy/autoresearch",
+   "desc": "Karpathy's autoresearch loop: baseline, change one thing, measure, keep/revert, log, repeat",
+   "category": "Agents & harnesses",
+   "source": "slash1s graph-prompt lab note built on Karpathy autoresearch",
+   "date": "2026-12-09",
+   "score": null,
+   "tags": [
+    "autoresearch",
+    "loop",
+    "github"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Kiro",
+   "url": "https://kiro.dev",
+   "desc": "AI-tool developer platform; manifesto on frontier engineering.",
+   "category": "Agents & harnesses",
+   "source": "playbook 09-learn",
+   "date": null,
+   "score": null,
+   "tags": [
+    "ide",
+    "agents"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "kitasota/jev-ultrafast",
+   "url": "https://github.com/kitasota/jev-ultrafast",
+   "desc": "A browser agent that chooses instead of generating \u2014 picks from what the page offers (Jev-style decision pattern applied to browsing), with seven-second searches as\u2026",
+   "category": "Agents & harnesses",
+   "source": "playbook github-repos \u2014 Sep 25 \u2014 @qendresahhoti \"5 infrastructure repos\" (Qendresa Hoti)",
+   "date": "2026-09-25",
+   "score": 6.5,
+   "tags": [
+    "agent",
+    "browser-agent",
+    "github",
+    "github-repo",
+    "jev",
+    "scored"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "kritt-ai/open-kritt",
+   "url": "https://github.com/kritt-ai/open-kritt",
+   "desc": "Agent repo from techwith.ram set; AGPL-3.0 flagged",
+   "category": "Agents & harnesses",
+   "source": "@techwith.ram 8 open-source repos",
+   "date": "2026-10-18",
+   "score": 6.0,
+   "tags": [
+    "github-repo"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "langbot-app/LangBot",
+   "url": "https://github.com/langbot-app/LangBot",
+   "desc": "Puts AI agents inside chat apps (WhatsApp, Telegram, Slack, Discord, DingTalk)",
+   "category": "Agents & harnesses",
+   "source": "@artofthepossible.ai 7 fastest-growing AI tools reel (Dec 17)",
+   "date": "2026-12-19",
+   "score": null,
+   "tags": [
+    "chatbot",
+    "github"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "lymvista/DeskDive",
+   "url": "https://github.com/lymvista/DeskDive",
+   "desc": "16 MB Rust open-source Skydive alternative; agents see/control computer, any model plus stdio MCP",
+   "category": "Agents & harnesses",
+   "source": "Repo extraction",
+   "date": "2026-12-16",
+   "score": null,
+   "tags": [
+    "computer-use",
+    "mcp",
+    "rust",
+    "github"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Make",
+   "url": "https://make.com",
+   "desc": "Workflow automation platform with free AI automation tutorials.",
+   "category": "Agents & harnesses",
+   "source": "playbook 09-learn",
+   "date": null,
+   "score": null,
+   "tags": [
+    "automation"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "metaevo-ai/harness-zero",
+   "url": "https://github.com/metaevo-ai/harness-zero",
+   "desc": "Harness-Zero code: distill harness into model weights (arXiv:2609.24974)",
+   "category": "Agents & harnesses",
+   "source": "@parthknowsai reel paper lookup",
+   "date": "2026-10-13",
+   "score": null,
+   "tags": [
+    "harness",
+    "distillation",
+    "github-repo"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Microsoft Power Automate",
+   "url": "https://make.powerautomate.com",
+   "desc": "Scheduled deterministic flows (e.g. daily email recap) before escalating to AI.",
+   "category": "Agents & harnesses",
+   "source": "playbook 04-automation",
+   "date": null,
+   "score": null,
+   "tags": [
+    "automation",
+    "microsoft"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "Mini-SWE-Agent",
+   "url": "https://github.com/SWE-agent/mini-swe-agent",
+   "desc": "Minimal SWE harness; same weights scored 62% there vs 33% in Claude Code",
+   "category": "Agents & harnesses",
+   "source": "HF multi-harness RL guide",
+   "date": "2026-10-12",
+   "score": null,
+   "tags": [
+    "rl"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "mvschwarz/openrig",
+   "url": "https://github.com/mvschwarz/openrig",
+   "desc": "Build your own network of agents from Claude Code, Codex, and Pi \u2014 persistent teams with roles and shared context, instead of one-off agent runs.",
+   "category": "Agents & harnesses",
+   "source": "playbook github-repos \u2014 Sep 29 \u2014 @okaashish \"8 Free GitHub Repos Going Viral\" (Aashish Pahwa)",
+   "date": "2026-09-29",
+   "score": 6.5,
+   "tags": [
+    "agent",
+    "github",
+    "github-repo",
+    "scored"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "n8n",
+   "url": "https://n8n.io",
+   "desc": "Workflow automation platform with free AI automation tutorials.",
+   "category": "Agents & harnesses",
+   "source": "playbook 09-learn",
+   "date": null,
+   "score": null,
+   "tags": [
+    "automation"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "n8n-io/nod",
+   "url": "https://github.com/n8n-io/nod",
+   "desc": "Fastest-growing GitHub repo from the reel; no description recorded in sources",
+   "category": "Agents & harnesses",
+   "source": "@artofthepossible.ai 6 fastest-growing GitHub repos reel (Nov 29)",
+   "date": "2026-11-30",
+   "score": null,
+   "tags": [
+    "github",
+    "github-repo"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "oh-my-pi",
+   "url": "https://github.com/can1357/oh-my-pi",
+   "desc": "Pi-ecosystem fork/project named in Pi dossier",
+   "category": "Agents & harnesses",
+   "source": "Pi harness deep dive",
+   "date": "2026-10-10",
+   "score": null,
+   "tags": [
+    "harness"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "openai/symphony",
+   "url": "https://github.com/openai/symphony",
+   "desc": "OpenAI's official harness for turning project work into isolated, autonomous implementation runs \u2014 connect it to Linear, it monitors incoming work and spawns agents\u2026",
+   "category": "Agents & harnesses",
+   "source": "playbook github-repos \u2014 Oct 3 \u2014 @meow.codes \"openai/symphony\" (GIT Dev)",
+   "date": "2026-10-03",
+   "score": 7.5,
+   "tags": [
+    "agent",
+    "github",
+    "github-repo",
+    "harness",
+    "scored"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "OpenClaw",
+   "url": "https://github.com/openclaw/openclaw",
+   "desc": "Pi-ecosystem agent project named in Pi dossier",
+   "category": "Agents & harnesses",
+   "source": "Pi harness deep dive",
+   "date": "2026-10-10",
+   "score": null,
+   "tags": [
+    "harness"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "openclaw/openclaw",
+   "url": "https://github.com/openclaw/openclaw",
+   "desc": "OpenClaw personal agent harness (145k stars).",
+   "category": "Agents & harnesses",
+   "source": "deep-dives/pi-harness",
+   "date": null,
+   "score": null,
+   "tags": [
+    "agent",
+    "harness"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "OpenEnv",
+   "url": "https://github.com/openenv/OpenEnv",
+   "desc": "Environment interface in HF multi-harness RL stack",
+   "category": "Agents & harnesses",
+   "source": "HF multi-harness RL guide",
+   "date": "2026-10-12",
+   "score": null,
+   "tags": [
+    "rl"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Orca",
+   "url": "https://github.com/stablyai/orca",
+   "desc": "Hosts/supervises bots and agent sessions in @ai.native.founder software-factory architecture",
+   "category": "Agents & harnesses",
+   "source": "@ai.native.founder software-factory architecture reel",
+   "date": "2026-12-12",
+   "score": null,
+   "tags": [
+    "orchestration",
+    "software-factory",
+    "url-unverified"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Orgo",
+   "url": "https://www.orgo.ai/",
+   "desc": "Cloud computers for agents",
+   "category": "Agents & harnesses",
+   "source": "@taayjus 30 tools reel",
+   "date": "2026-12-27",
+   "score": null,
+   "tags": [
+    "run-agents",
+    "cloud-computer",
+    "url-unverified"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "paperclipai/paperclip",
+   "url": "https://github.com/paperclipai/paperclip",
+   "desc": "The open-source app for managing AI agents at work \u2014 an operations plane for the agents your team runs, instead of each agent living in someone's terminal.",
+   "category": "Agents & harnesses",
+   "source": "playbook github-repos \u2014 This week \u2014 @lasthumannode \"GitHub's Most Starred\" (Sep 28 \u2013 Oct 4)",
+   "date": "2026-10-04",
+   "score": 7.0,
+   "tags": [
+    "agent",
+    "github",
+    "github-repo",
+    "scored"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "Pi",
+   "url": "https://pi.dev",
+   "desc": "Minimal open-source coding-agent harness (Mario Zechner), sub-1k system prompt, plugin/extensions model",
+   "category": "Agents & harnesses",
+   "source": "@sourcerypod reel + pi.dev Matt sent",
+   "date": "2026-10-10",
+   "score": null,
+   "tags": [
+    "harness",
+    "local-first"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Pi Durable",
+   "url": null,
+   "desc": "SQLite+JSONL durable-session package for Pi",
+   "category": "Agents & harnesses",
+   "source": "Pi harness deep dive",
+   "date": "2026-10-10",
+   "score": null,
+   "tags": [
+    "harness"
+   ],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "Pomerado",
+   "url": "https://github.com/Pomerado/pomerado",
+   "desc": "Website APIs for agents",
+   "category": "Agents & harnesses",
+   "source": "@taayjus 30 tools reel",
+   "date": "2026-12-27",
+   "score": null,
+   "tags": [
+    "run-agents",
+    "api",
+    "url-unverified"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Project HydraFusion",
+   "url": "https://gh.io/githubcopilotd",
+   "desc": "GitHub Copilot orchestrator: frontier-level coding from the routing/orchestration layer.",
+   "category": "Agents & harnesses",
+   "source": "playbook 07-ai-news",
+   "date": null,
+   "score": null,
+   "tags": [
+    "copilot",
+    "orchestration"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "sirredbeard/Lerna",
+   "url": "https://github.com/sirredbeard/Lerna",
+   "desc": "Use HydraFusion in the Copilot CLI and watch subagents live.",
+   "category": "Agents & harnesses",
+   "source": "playbook 07-ai-news",
+   "date": null,
+   "score": null,
+   "tags": [
+    "copilot",
+    "subagents"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "spinabot/brigade",
+   "url": "https://github.com/spinabot/brigade",
+   "desc": "Your personal intelligence, self-hosted \u2014 a crew of agents on an org chart sharing one long-term memory (Tideline), delegating to each other, switching models\u2026",
+   "category": "Agents & harnesses",
+   "source": "playbook github-repos \u2014 Oct 9 \u2014 @replace.so \"9 repos worth trying\" (Replace.so)",
+   "date": "2026-10-09",
+   "score": 7.0,
+   "tags": [
+    "agent",
+    "github",
+    "github-repo",
+    "memory",
+    "scored"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "stablyai/orca",
+   "url": "https://github.com/stablyai/orca",
+   "desc": "An ADE (agentic development environment) for working with a fleet of parallel agents \u2014 run any coding agent with your own subscription, in parallel workspaces.",
+   "category": "Agents & harnesses",
+   "source": "playbook github-repos \u2014 Sep 25 \u2014 @entrenology \"5 open-source AI projects exploding\" (Entrenology)",
+   "date": "2026-09-25",
+   "score": 8.0,
+   "tags": [
+    "agent",
+    "agent-fleet",
+    "github",
+    "github-repo",
+    "scored"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "T3 Code",
+   "url": "https://github.com/pingdotgg/t3code",
+   "desc": "Coding-agent runner from @charlieautomates fastest-growing Claude repos list",
+   "category": "Agents & harnesses",
+   "source": "@taayjus 30 tools reel",
+   "date": "2026-12-27",
+   "score": null,
+   "tags": [
+    "build",
+    "coding-agent",
+    "github-repo"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Tilo",
+   "url": "https://code.tilo.so/tilo/tilo",
+   "desc": "Shared machine for agents",
+   "category": "Agents & harnesses",
+   "source": "@taayjus 30 tools reel",
+   "date": "2026-12-27",
+   "score": null,
+   "tags": [
+    "run-agents",
+    "shared-machine",
+    "url-unverified"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Unreal Agent",
+   "url": null,
+   "desc": "Deep-dive dossier subject from Matt's saved material",
+   "category": "Agents & harnesses",
+   "source": "Playbook dossiers",
+   "date": "2026-10-04",
+   "score": null,
+   "tags": [],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "unreallabsai/unreal-agent",
+   "url": "https://github.com/unreallabsai/unreal-agent",
+   "desc": "Unreal Agent: async-first agent harness claiming state-of-the-art cost efficiency.",
+   "category": "Agents & harnesses",
+   "source": "deep-dives/unreal-agent",
+   "date": null,
+   "score": null,
+   "tags": [
+    "harness",
+    "cost"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "varmabudharaju/swarm",
+   "url": "https://github.com/varmabudharaju/swarm",
+   "desc": "\"A foreman for teams of Claude Code agents\" \u2014 decomposes one goal into a parallel task graph, checkpoints every result to disk via hooks, survives interruptions with\u2026",
+   "category": "Agents & harnesses",
+   "source": "playbook github-repos \u2014 Sep 29 \u2014 @okaashish \"8 Free GitHub Repos Going Viral\" (Aashish Pahwa)",
+   "date": "2026-09-29",
+   "score": 5.5,
+   "tags": [
+    "agent",
+    "github",
+    "github-repo",
+    "scored"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "vercel-labs/agent-browser",
+   "url": "https://github.com/vercel-labs/agent-browser",
+   "desc": "Agent browser automation from Vercel Labs",
+   "category": "Agents & harnesses",
+   "source": "@charlieautomates 10 fastest-growing Claude repos",
+   "date": "2026-11-25",
+   "score": null,
+   "tags": [
+    "github-repo"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Voiceflow",
+   "url": "https://voiceflow.com",
+   "desc": "Voice/chat agent builder with free tutorials.",
+   "category": "Agents & harnesses",
+   "source": "playbook 09-learn",
+   "date": null,
+   "score": null,
+   "tags": [
+    "voice",
+    "agents"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "Warp",
+   "url": "https://github.com/warpdotdev/warp",
+   "desc": "Software-factory engineering talk by Zach Lloyd/Warp distilled for enterprise adoption",
+   "category": "Agents & harnesses",
+   "source": "Zach Lloyd / Warp, AI Engineer World's Fair",
+   "date": "2026-10-02",
+   "score": null,
+   "tags": [
+    "software-factory"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Zapier",
+   "url": "https://zapier.com",
+   "desc": "Automation platform scored on integration breadth vs Google's Gmail agent builder.",
+   "category": "Agents & harnesses",
+   "source": "playbook 04-automation",
+   "date": null,
+   "score": null,
+   "tags": [
+    "automation",
+    "integrations"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "ArcticFox2029/chamnan",
+   "url": "https://github.com/ArcticFox2029/chamnan",
+   "desc": "A repo-local engineering-context index \u2014 commits an architecture index, impact map, session records, and decisions as Markdown beside the code, so an agent reads\u2026",
+   "category": "Context & memory",
+   "source": "playbook github-repos \u2014 Oct 6 \u2014 Web find: chamnan (answer to the Oct 4 context-cost tooling ask)",
+   "date": "2026-10-06",
+   "score": 7.0,
+   "tags": [
+    "agent",
+    "context",
+    "github",
+    "github-repo",
+    "local-first",
+    "scored"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "Asymptote-Labs/agent-beacon",
+   "url": "https://github.com/Asymptote-Labs/agent-beacon",
+   "desc": "The cross-harness, self-improving memory layer for AI agents \u2014 carries your corrections across Claude Code, Cursor, Codex, and 20+ more tools, instead of each tool\u2026",
+   "category": "Context & memory",
+   "source": "playbook github-repos \u2014 Sep 25 \u2014 @qendresahhoti \"5 infrastructure repos\" (Qendresa Hoti)",
+   "date": "2026-09-25",
+   "score": 8.5,
+   "tags": [
+    "agent",
+    "cross-harness",
+    "github",
+    "github-repo",
+    "memory",
+    "scored"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "Chroma",
+   "url": "https://www.trychroma.com/",
+   "desc": "Open-source vector DB: dense/sparse/hybrid retrieval, in-memory or server.",
+   "category": "Context & memory",
+   "source": "deep-dives/hybrid-search-retrieval",
+   "date": null,
+   "score": null,
+   "tags": [
+    "rag",
+    "retrieval",
+    "vector-db"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "dorianbrown/rank_bm25",
+   "url": "https://github.com/dorianbrown/rank_bm25",
+   "desc": "Tiny BM25 library \u2014 'a two line search engine' for hybrid retrieval.",
+   "category": "Context & memory",
+   "source": "deep-dives/hybrid-search-retrieval",
+   "date": null,
+   "score": null,
+   "tags": [
+    "bm25",
+    "search"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "dzhng/jevgrep",
+   "url": "https://github.com/dzhng/jevgrep",
+   "desc": "\"Find code by asking what it does\" \u2014 a CLI for coding agents that uses Jev to discover relevant files and source context, returning exact lines instead of whole files\u2026",
+   "category": "Context & memory",
+   "source": "playbook github-repos \u2014 Oct 11 \u2014 direct share: dzhng/jevgrep",
+   "date": "2026-10-11",
+   "score": 6.0,
+   "tags": [
+    "agent",
+    "code-search",
+    "github",
+    "github-repo",
+    "jev",
+    "scored"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "facebookresearch/context-language-models",
+   "url": "https://github.com/facebookresearch/context-language-models",
+   "desc": "Context Language Models (CLM) paper repo: live context mirrored into an editable file the model rewrites",
+   "category": "Context & memory",
+   "source": "playbook 02 + deep-dives/context-language-models",
+   "date": "2026-10-04",
+   "score": null,
+   "tags": [
+    "clm",
+    "context",
+    "github-repo",
+    "memory",
+    "research"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "glossary.md (Matt Pocock idea)",
+   "url": null,
+   "desc": "Shared repo vocabulary file defining concepts with synonyms to avoid; 13-entry starter draft delivered in your_files/glossary.md",
+   "category": "Context & memory",
+   "source": "Matt Pocock glossary.md via @itisjiwan",
+   "date": "2026-12-25",
+   "score": null,
+   "tags": [
+    "glossary",
+    "context"
+   ],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "GPTCache",
+   "url": "https://github.com/zilliztech/GPTCache",
+   "desc": "Semantic cache for LLM calls, 40-70% fewer calls claimed",
+   "category": "Context & memory",
+   "source": "Tokenomics deep dive / OSS tools research",
+   "date": "2026-10-04",
+   "score": null,
+   "tags": [
+    "tokenomics"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Graphify-Labs/graphify",
+   "url": "https://github.com/Graphify-Labs/graphify",
+   "desc": "Codebase knowledge graph: local tree-sitter AST, graph.html/GRAPH_REPORT.md/graph.json, installs for Copilot CLI/VS Code (paid Cloud layer flagged)",
+   "category": "Context & memory",
+   "source": "Nate Herk (@nateherkai) 5 Claude Code skills worth installing",
+   "date": "2026-12-25",
+   "score": null,
+   "tags": [
+    "skill",
+    "github"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "hydra-db/open-glean",
+   "url": "https://github.com/hydra-db/open-glean",
+   "desc": "Open-source AI platform for knowledge work \u2014 connect your apps, find answers, get work done.",
+   "category": "Context & memory",
+   "source": "playbook github-repos \u2014 Sep 29 \u2014 @okaashish \"8 Free GitHub Repos Going Viral\" (Aashish Pahwa)",
+   "date": "2026-09-29",
+   "score": 7.0,
+   "tags": [
+    "github",
+    "github-repo",
+    "scored"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "ivanlukianenko/wikiskill",
+   "url": "https://github.com/ivanlukianenko/wikiskill",
+   "desc": "WikiSkill reimplementation with paper mapping: persistent wiki memory + gated skills.",
+   "category": "Context & memory",
+   "source": "deep-dives/wikiskill",
+   "date": null,
+   "score": null,
+   "tags": [
+    "memory",
+    "skills"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "JayPokale/Chisle",
+   "url": "https://github.com/JayPokale/Chisle",
+   "desc": "Cuts your AI coding agent's token bill on three axes: terse prose, YAGNI-first code, and tool-output compression.",
+   "category": "Context & memory",
+   "source": "playbook github-repos \u2014 Sep 27 \u2014 @sebastianhardy_ \"5 guardrail repos before your agent writes another line\" (Sebastian Hardy)",
+   "date": "2026-09-27",
+   "score": 8.5,
+   "tags": [
+    "agent",
+    "github",
+    "scored",
+    "token"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "leanctx",
+   "url": null,
+   "desc": "Context-compression tool, 40-60% claim, newer",
+   "category": "Context & memory",
+   "source": "Tokenomics deep dive / OSS tools research",
+   "date": "2026-10-04",
+   "score": null,
+   "tags": [
+    "tokenomics"
+   ],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "LLMLingua",
+   "url": "https://github.com/microsoft/LLMLingua",
+   "desc": "Microsoft prompt-compression tool, up to 20x claim",
+   "category": "Context & memory",
+   "source": "Tokenomics deep dive / OSS tools research",
+   "date": "2026-10-04",
+   "score": null,
+   "tags": [
+    "tokenomics"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "microsoft/markitdown",
+   "url": "https://github.com/microsoft/markitdown",
+   "desc": "Converts files (PDF/Office/image/audio) to Markdown for agent-readable context",
+   "category": "Context & memory",
+   "source": "playbook 04-automation",
+   "date": "2026-10-03",
+   "score": null,
+   "tags": [
+    "github-repo",
+    "ingestion",
+    "markdown"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "Mintplex-Labs/anything-llm",
+   "url": "https://github.com/Mintplex-Labs/anything-llm",
+   "desc": "\"Stop renting your intelligence.\" All-in-one desktop app for a local-first AI experience \u2014 drop in PDFs and SOPs, chat with them (RAG), run agents, multi-user mode.",
+   "category": "Context & memory",
+   "source": "playbook github-repos \u2014 Oct 11 \u2014 @seymourofdevin reel: free GitHub tools that replace paid AI subscriptions",
+   "date": "2026-10-11",
+   "score": 8.5,
+   "tags": [
+    "agent",
+    "github",
+    "github-repo",
+    "local-first",
+    "rag",
+    "scored"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "mksglu/context-mode",
+   "url": "https://github.com/mksglu/context-mode",
+   "desc": "Context window optimization for AI coding agents \u2014 sandboxes tool output (claimed 98% reduction), persists session memory in SQLite, \"Think in Code\" (the LLM programs\u2026",
+   "category": "Context & memory",
+   "source": "playbook github-repos \u2014 Oct 9 \u2014 @git.radar \"context-mode\" (Git Radar)",
+   "date": "2026-10-09",
+   "score": 8.5,
+   "tags": [
+    "agent",
+    "claude-plugin",
+    "context",
+    "github",
+    "github-repo",
+    "mcp",
+    "memory",
+    "scored"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "NotebookLM",
+   "url": "https://notebooklm.google.com",
+   "desc": "Google's free notebook/research engine; used as offload for comprehension-heavy analysis and content drafting.",
+   "category": "Context & memory",
+   "source": "playbook 01/04 + TOOLS-INVENTORY",
+   "date": null,
+   "score": null,
+   "tags": [
+    "research",
+    "free-engine"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "Obsidian",
+   "url": "https://obsidian.md",
+   "desc": "Local markdown knowledge base / graph view \u2014 second-brain substrate for agents.",
+   "category": "Context & memory",
+   "source": "playbook 04/09",
+   "date": null,
+   "score": null,
+   "tags": [
+    "notes",
+    "markdown"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "opendatalab/MinerU",
+   "url": "https://github.com/opendatalab/MinerU",
+   "desc": "Transforms PDFs and Office docs into LLM-ready Markdown/JSON for agentic workflows \u2014 the pre-ingestion step that makes \"retrieve, don't stuff\" actually work. 81k\u2026",
+   "category": "Context & memory",
+   "source": "playbook github-repos \u2014 Sep 29 \u2014 @okaashish \"8 Free GitHub Repos Going Viral\" (Aashish Pahwa)",
+   "date": "2026-09-29",
+   "score": 9.0,
+   "tags": [
+    "agent",
+    "extraction",
+    "github",
+    "github-repo",
+    "scored"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "rank_bm25",
+   "url": "https://github.com/dorianbrown/rank_bm25",
+   "desc": "BM25 implementation (0.2.2, Apache 2.0); no preprocessing \u2014 tokenizer is retrieval behavior",
+   "category": "Context & memory",
+   "source": "@datasciencebrain hybrid-search carousel",
+   "date": "2026-10-17",
+   "score": null,
+   "tags": [
+    "rag",
+    "retrieval"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "sentence-transformers",
+   "url": "https://sbert.net/docs/quickstart.html",
+   "desc": "Standard sentence-embedding / cross-encoder library.",
+   "category": "Context & memory",
+   "source": "deep-dives/hybrid-search-retrieval",
+   "date": null,
+   "score": null,
+   "tags": [
+    "embeddings",
+    "rag",
+    "retrieval"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "Tencent/WeKnora",
+   "url": "https://github.com/Tencent/WeKnora",
+   "desc": "Named in @lasthumannode GitHub's Most Starred 9.21-9.27 roundup",
+   "category": "Context & memory",
+   "source": "@lasthumannode roundup",
+   "date": "2026-10-03",
+   "score": null,
+   "tags": [
+    "github-repo"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "trailhq/Trail-Code (Graft)",
+   "url": "https://github.com/trailhq/Trail-Code",
+   "desc": "Codebase map as linked markdown nodes + tree-sitter wiring graph, no embeddings, served via CLI/MCP (vendor claims fewer tokens/tool calls)",
+   "category": "Context & memory",
+   "source": "Repo identification ask (Graft renamed)",
+   "date": "2026-12-25",
+   "score": 8.5,
+   "tags": [
+    "codebase-map",
+    "github",
+    "github-repo",
+    "mcp"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Unblocked",
+   "url": null,
+   "desc": "Relational context engine: scattered context in, grounded context out, deterministic schema resolution",
+   "category": "Context & memory",
+   "source": "Peter Werry AI Engineer talk",
+   "date": "2026-10-11",
+   "score": null,
+   "tags": [
+    "context-engine"
+   ],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "VectifyAI/PageIndex",
+   "url": "https://github.com/VectifyAI/PageIndex",
+   "desc": "Vectorless, reasoning-based RAG \u2014 replaces the vector index with a hierarchical tree index and lets an LLM reason its way through it, the way a human turns to the\u2026",
+   "category": "Context & memory",
+   "source": "playbook github-repos \u2014 Oct 9 \u2014 @replace.so \"9 repos worth trying\" (Replace.so)",
+   "date": "2026-10-09",
+   "score": 8.0,
+   "tags": [
+    "github",
+    "github-repo",
+    "rag",
+    "scored"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "vectorize-io/hindsight",
+   "url": "https://github.com/vectorize-io/hindsight",
+   "desc": "Agent memory that learns; real docs, MIT",
+   "category": "Context & memory",
+   "source": "playbook github-repos \u2014 This week \u2014 @lasthumannode \"GitHub's Most Starred\" (Sep 28 \u2013 Oct 4)",
+   "date": "2026-10-04",
+   "score": 9.0,
+   "tags": [
+    "agent",
+    "github",
+    "github-repo",
+    "memory",
+    "scored"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "WikiSkill",
+   "url": "https://arxiv.org/abs/2608.27454",
+   "desc": "Persistent agent memory paper: immutable raw traces, never-reset wiki, reversible gated skills",
+   "category": "Context & memory",
+   "source": "eesel.ai link Matt sent; Google Research paper",
+   "date": "2026-10-08",
+   "score": null,
+   "tags": [
+    "memory",
+    "skills",
+    "paper"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "anthropics/financial-services",
+   "url": "https://github.com/anthropics/financial-services",
+   "desc": "Named in @lasthumannode GitHub's Most Starred 9.21-9.27 roundup",
+   "category": "Data & analytics",
+   "source": "@lasthumannode roundup",
+   "date": "2026-10-03",
+   "score": null,
+   "tags": [
+    "github-repo"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "ccusage",
+   "url": "https://github.com/ccusage/ccusage",
+   "desc": "Per-dev CLI spend tracker for Claude Code/Codex/Gemini CLI",
+   "category": "Data & analytics",
+   "source": "Tokenomics deep dive / OSS tools research",
+   "date": "2026-10-04",
+   "score": null,
+   "tags": [
+    "tokenomics"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "colorbrewer2.org",
+   "url": "https://colorbrewer2.org",
+   "desc": "Dataviz reference site from Matt's 'give me the 5 sites' extraction, verified live",
+   "category": "Data & analytics",
+   "source": "@bhawna.io / @its.aimall dataviz reels",
+   "date": "2026-10-30",
+   "score": null,
+   "tags": [
+    "dataviz"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "dashboarddesignpatterns.github.io",
+   "url": "https://dashboarddesignpatterns.github.io",
+   "desc": "Dataviz reference site from Matt's 'give me the 5 sites' extraction, verified live",
+   "category": "Data & analytics",
+   "source": "@bhawna.io / @its.aimall dataviz reels",
+   "date": "2026-10-30",
+   "score": null,
+   "tags": [
+    "dataviz"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "data-to-viz.com",
+   "url": "https://data-to-viz.com",
+   "desc": "Dataviz reference site from Matt's 'give me the 5 sites' extraction, verified live",
+   "category": "Data & analytics",
+   "source": "@bhawna.io / @its.aimall dataviz reels",
+   "date": "2026-10-30",
+   "score": null,
+   "tags": [
+    "dataviz"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Databuddy",
+   "url": "https://www.databuddy.cc/",
+   "desc": "Analytics",
+   "category": "Data & analytics",
+   "source": "@taayjus 30 tools reel",
+   "date": "2026-12-27",
+   "score": null,
+   "tags": [
+    "learn-sell",
+    "analytics",
+    "url-unverified"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "dataviz-inspiration.com",
+   "url": "https://dataviz-inspiration.com",
+   "desc": "Dataviz reference site from Matt's 'give me the 5 sites' extraction, verified live",
+   "category": "Data & analytics",
+   "source": "@bhawna.io / @its.aimall dataviz reels",
+   "date": "2026-10-30",
+   "score": null,
+   "tags": [
+    "dataviz"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Datawrapper",
+   "url": null,
+   "desc": "Publication-ready charts \u2014 free dataviz tool, no URL verified in sources",
+   "category": "Data & analytics",
+   "source": "@its.aimall 5 free data visualization tools reel",
+   "date": "2026-12-03",
+   "score": null,
+   "tags": [
+    "dataviz",
+    "charts",
+    "url-unverified"
+   ],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "Dell AI Data Platform",
+   "url": null,
+   "desc": "Enterprise semantic layer + knowledge graph pitched at the token bill, spend-capped Knowledge Agents, on-prem",
+   "category": "Data & analytics",
+   "source": "Dell Oct 6 announcement deep dive",
+   "date": "2026-10-06",
+   "score": null,
+   "tags": [
+    "enterprise",
+    "semantic-layer"
+   ],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "firecrawl/anydoc",
+   "url": "https://github.com/firecrawl/anydoc",
+   "desc": "Document-to-Markdown ingestion from Firecrawl",
+   "category": "Data & analytics",
+   "source": "@techwith.ram 8 open-source repos",
+   "date": "2026-10-18",
+   "score": 6.5,
+   "tags": [
+    "github-repo"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "firecrawl/firecrawl",
+   "url": "https://github.com/firecrawl/firecrawl",
+   "desc": "Turns any messy page or PDF into clean Markdown your agent can actually read \u2014 search, scrape, and interact with the web at scale.",
+   "category": "Data & analytics",
+   "source": "playbook github-repos \u2014 Sep 25 \u2014 @qendresahhoti \"5 infrastructure repos\" (Qendresa Hoti)",
+   "date": "2026-09-25",
+   "score": 8.0,
+   "tags": [
+    "agent",
+    "github",
+    "github-repo",
+    "markdown",
+    "scored",
+    "scraping"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "Flourish",
+   "url": null,
+   "desc": "Animated data visualizations \u2014 free dataviz tool, no URL verified in sources",
+   "category": "Data & analytics",
+   "source": "@its.aimall 5 free data visualization tools reel",
+   "date": "2026-12-03",
+   "score": null,
+   "tags": [
+    "dataviz",
+    "charts",
+    "url-unverified"
+   ],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "Helicone",
+   "url": "https://github.com/Helicone/helicone",
+   "desc": "LLM observability; maintenance mode after Mintlify acquisition",
+   "category": "Data & analytics",
+   "source": "Tokenomics deep dive / OSS tools research",
+   "date": "2026-10-04",
+   "score": null,
+   "tags": [
+    "tokenomics"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Langfuse",
+   "url": "https://github.com/langfuse/langfuse",
+   "desc": "LLM observability, MIT (acquired by ClickHouse Jan 2026)",
+   "category": "Data & analytics",
+   "source": "Tokenomics deep dive / OSS tools research",
+   "date": "2026-10-04",
+   "score": null,
+   "tags": [
+    "tokenomics"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Netter",
+   "url": "https://netter.ai",
+   "desc": "Analytics",
+   "category": "Data & analytics",
+   "source": "@taayjus 30 tools reel",
+   "date": "2026-12-27",
+   "score": null,
+   "tags": [
+    "learn-sell",
+    "analytics",
+    "url-unverified"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Observable Plot",
+   "url": null,
+   "desc": "Custom JavaScript charts \u2014 free dataviz tool, no URL verified in sources",
+   "category": "Data & analytics",
+   "source": "@its.aimall 5 free data visualization tools reel",
+   "date": "2026-12-03",
+   "score": null,
+   "tags": [
+    "dataviz",
+    "charts",
+    "url-unverified"
+   ],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "OpenAI in-house data agent",
+   "url": "https://openai.com/index/inside-our-in-house-data-agent",
+   "desc": "Six context layers, daily offline pre-compute to embeddings/RAG, golden-SQL evals",
+   "category": "Data & analytics",
+   "source": "@askdatadawn reel underlying article",
+   "date": "2026-10-13",
+   "score": null,
+   "tags": [
+    "data-agent",
+    "context"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Opik",
+   "url": "https://github.com/comet-ml/opik",
+   "desc": "LLM observability/evals, Apache-2.0, actively developed",
+   "category": "Data & analytics",
+   "source": "Tokenomics deep dive / OSS tools research",
+   "date": "2026-10-04",
+   "score": null,
+   "tags": [
+    "tokenomics"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Plotly",
+   "url": null,
+   "desc": "Interactive Python charts \u2014 free dataviz tool, no URL verified in sources",
+   "category": "Data & analytics",
+   "source": "@its.aimall 5 free data visualization tools reel",
+   "date": "2026-12-03",
+   "score": null,
+   "tags": [
+    "dataviz",
+    "charts",
+    "url-unverified"
+   ],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "RAWGraphs",
+   "url": "https://github.com/rawgraphs/rawgraphs-app",
+   "desc": "Complex data charts e.g. Sankey diagrams \u2014 free dataviz tool, no URL verified in sources",
+   "category": "Data & analytics",
+   "source": "@its.aimall 5 free data visualization tools reel",
+   "date": "2026-12-03",
+   "score": null,
+   "tags": [
+    "dataviz",
+    "charts",
+    "url-unverified"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "realZachi/pg-jev",
+   "url": "https://github.com/realZachi/pg-jev",
+   "desc": "Postgres extension: filter and rank rows with plain-language (Jev) conditions.",
+   "category": "Data & analytics",
+   "source": "playbook 02-jev-context-economics",
+   "date": "2026-10-07",
+   "score": null,
+   "tags": [
+    "github-repo",
+    "jev",
+    "postgres"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "storytellingwithdata.com",
+   "url": "https://storytellingwithdata.com",
+   "desc": "Dataviz reference site from Matt's 'give me the 5 sites' extraction, verified live",
+   "category": "Data & analytics",
+   "source": "@bhawna.io / @its.aimall dataviz reels",
+   "date": "2026-10-30",
+   "score": null,
+   "tags": [
+    "dataviz"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "tokenbill",
+   "url": null,
+   "desc": "Named in tokenomics synthesis as an open cost-tooling reference",
+   "category": "Data & analytics",
+   "source": "Tokenomics deep dive / OSS tools research",
+   "date": "2026-10-04",
+   "score": null,
+   "tags": [
+    "tokenomics"
+   ],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "tokencost",
+   "url": "https://github.com/AgentOps-AI/tokencost",
+   "desc": "Pre-call token cost estimator covering 400+ models",
+   "category": "Data & analytics",
+   "source": "Tokenomics deep dive / OSS tools research",
+   "date": "2026-10-04",
+   "score": null,
+   "tags": [
+    "tokenomics"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Vercel AI Gateway Production Index",
+   "url": "https://vercel.com/blog/ai-gateway-production-index-september-2026",
+   "desc": "Aggregated gateway traffic data behind the open-vs-closed token volume chart",
+   "category": "Data & analytics",
+   "source": "@techno.optimist.prime / Guillermo Rauch chart provenance",
+   "date": "2026-10-06",
+   "score": null,
+   "tags": [
+    "tokenomics",
+    "data"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "21st Dev MCP",
+   "url": null,
+   "desc": "Claude UI-design plugin from @nick_saraev's '5 design systems' list (creator claims unverified)",
+   "category": "Design & UI",
+   "source": "@nick_saraev 5 design systems reel",
+   "date": "2026-12-02",
+   "score": null,
+   "tags": [
+    "claude",
+    "design-plugin",
+    "url-unverified"
+   ],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "21st.dev",
+   "url": "https://21st.dev",
+   "desc": "Real UI components / references to feed design generation instead of prompting from nothing.",
+   "category": "Design & UI",
+   "source": "playbook 01/06",
+   "date": null,
+   "score": null,
+   "tags": [
+    "components",
+    "ui"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "AffectUI",
+   "url": "https://www.affectui.com",
+   "desc": "AI agent app components (UI library / reference site)",
+   "category": "Design & UI",
+   "source": "@artofthepossible.ai 10 UI libraries list + @nateherkai/@stopslopai 10 reference sites",
+   "date": "2026-12-20",
+   "score": null,
+   "tags": [
+    "ui-library",
+    "reference"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Anime.js",
+   "url": "https://animejs.com",
+   "desc": "JavaScript animation library.",
+   "category": "Design & UI",
+   "source": "playbook 06-design-vibe-coding",
+   "date": null,
+   "score": null,
+   "tags": [
+    "animation"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "antfu/antfu",
+   "url": "https://github.com/antfu/antfu",
+   "desc": "Anthony Fu's profile README, example profile for all six GitSkins templates",
+   "category": "Design & UI",
+   "source": "@gitskins carousel",
+   "date": "2026-12-09",
+   "score": null,
+   "tags": [
+    "github-profile"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Arc UI",
+   "url": null,
+   "desc": "Calm animated components/data blocks UI library (link gated, unverified)",
+   "category": "Design & UI",
+   "source": "@artofthepossible.ai 10 UI libraries list + @nateherkai/@stopslopai 10 reference sites",
+   "date": "2026-12-20",
+   "score": null,
+   "tags": [
+    "ui-library",
+    "reference",
+    "url-unverified"
+   ],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "Astryx",
+   "url": "https://github.com/meta/astryx",
+   "desc": "Claude UI-design plugin from @nick_saraev's '5 design systems' list (creator claims unverified)",
+   "category": "Design & UI",
+   "source": "@nick_saraev 5 design systems reel",
+   "date": "2026-12-02",
+   "score": null,
+   "tags": [
+    "claude",
+    "design-plugin",
+    "url-unverified"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Awesmos",
+   "url": "https://awesmos.com",
+   "desc": "Design/UI reference site from @nateherkai list",
+   "category": "Design & UI",
+   "source": "@artofthepossible.ai 10 UI libraries list + @nateherkai/@stopslopai 10 reference sites",
+   "date": "2026-12-20",
+   "score": null,
+   "tags": [
+    "ui-library",
+    "reference"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Behance Motion",
+   "url": "https://behance.net/galleries/motion",
+   "desc": "Studio motion examples on Behance",
+   "category": "Design & UI",
+   "source": "@cooper.simson design/motion sites reel (extracted Nov 27)",
+   "date": "2026-11-27",
+   "score": null,
+   "tags": [
+    "design",
+    "motion",
+    "reference"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Bencho",
+   "url": "https://bencho.dev",
+   "desc": "Playful micro-interactions with sound (UI library / reference site)",
+   "category": "Design & UI",
+   "source": "@artofthepossible.ai 10 UI libraries list + @nateherkai/@stopslopai 10 reference sites",
+   "date": "2026-12-20",
+   "score": null,
+   "tags": [
+    "ui-library",
+    "reference"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "beUI",
+   "url": null,
+   "desc": "Animated web/mobile components UI library (link gated, unverified)",
+   "category": "Design & UI",
+   "source": "@artofthepossible.ai 10 UI libraries list + @nateherkai/@stopslopai 10 reference sites",
+   "date": "2026-12-20",
+   "score": null,
+   "tags": [
+    "ui-library",
+    "reference",
+    "url-unverified"
+   ],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "BoardUI",
+   "url": "https://www.boardui.com",
+   "desc": "Dashboards/charts for AI products (UI library / reference site)",
+   "category": "Design & UI",
+   "source": "@artofthepossible.ai 10 UI libraries list + @nateherkai/@stopslopai 10 reference sites",
+   "date": "2026-12-20",
+   "score": null,
+   "tags": [
+    "ui-library",
+    "reference"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Bolt.new",
+   "url": "https://bolt.new",
+   "desc": "AI app builder used in project-based AI onboarding builds.",
+   "category": "Design & UI",
+   "source": "playbook 09-learn",
+   "date": null,
+   "score": null,
+   "tags": [
+    "vibe-coding"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "cathrynlavery/diagram-design",
+   "url": "https://github.com/cathrynlavery/diagram-design",
+   "desc": "Editorial diagram design as an agent skill \u2014 42 diagram types as self-contained HTML + SVG, no build step, no JS, no external images.",
+   "category": "Design & UI",
+   "source": "playbook github-repos \u2014 Oct 7 \u2014 @justinmendez.ai \"diagram-design\" (Justin Mendez)",
+   "date": "2026-10-07",
+   "score": 8.0,
+   "tags": [
+    "agent",
+    "design",
+    "diagram",
+    "diagrams",
+    "github",
+    "github-repo",
+    "scored",
+    "skill"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "Codrops",
+   "url": "https://tympanus.net/codrops",
+   "desc": "Code demos (Tympanus Codrops)",
+   "category": "Design & UI",
+   "source": "@cooper.simson design/motion sites reel (extracted Nov 27)",
+   "date": "2026-11-27",
+   "score": null,
+   "tags": [
+    "design",
+    "motion",
+    "reference"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Continuous UI for AI",
+   "url": "https://code.chuanqisun.com/continuous-ui",
+   "desc": "Semantic zooming for realtime generative UI; zoom level sets abstraction (Chuanqi Sun, MIT Media Lab; no public repo)",
+   "category": "Design & UI",
+   "source": "@far___behind Continuous UI extraction",
+   "date": "2026-12-23",
+   "score": null,
+   "tags": [
+    "generative-ui",
+    "demo"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "cta.gallery",
+   "url": "https://cta.gallery",
+   "desc": "CTA/button designs",
+   "category": "Design & UI",
+   "source": "@cooper.simson design/motion sites reel (extracted Nov 27)",
+   "date": "2026-11-27",
+   "score": null,
+   "tags": [
+    "design",
+    "motion",
+    "reference"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "design.how",
+   "url": "https://design.how",
+   "desc": "Free UI/UX design resource",
+   "category": "Design & UI",
+   "source": "@uixwithcoffee 8 free UI/UX design resources carousel (7 named)",
+   "date": "2026-12-14",
+   "score": null,
+   "tags": [
+    "design-resource"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "designeer.xyz",
+   "url": "https://designeer.xyz",
+   "desc": "Free UI/UX design resource",
+   "category": "Design & UI",
+   "source": "@uixwithcoffee 8 free UI/UX design resources carousel (7 named)",
+   "date": "2026-12-14",
+   "score": null,
+   "tags": [
+    "design-resource"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Evil Charts",
+   "url": "https://evilcharts.com",
+   "desc": "Dashboard charts UI library / reference site",
+   "category": "Design & UI",
+   "source": "@artofthepossible.ai 10 UI libraries list + @nateherkai/@stopslopai 10 reference sites",
+   "date": "2026-12-20",
+   "score": null,
+   "tags": [
+    "ui-library",
+    "reference"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "fonteditors.com",
+   "url": "https://fonteditors.com",
+   "desc": "Free UI/UX design resource",
+   "category": "Design & UI",
+   "source": "@uixwithcoffee 8 free UI/UX design resources carousel (7 named)",
+   "date": "2026-12-14",
+   "score": null,
+   "tags": [
+    "design-resource"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "footer.design",
+   "url": "https://footer.design",
+   "desc": "Footer inspiration",
+   "category": "Design & UI",
+   "source": "@cooper.simson design/motion sites reel (extracted Nov 27)",
+   "date": "2026-11-27",
+   "score": null,
+   "tags": [
+    "design",
+    "motion",
+    "reference"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "GitSkins Wow",
+   "url": "https://gitskins.com/templates/",
+   "desc": "GitHub profile template: each tower is a week of commits (templates at gitskins.com/templates/<slug>, exact slug not recorded)",
+   "category": "Design & UI",
+   "source": "@gitskins carousel (templates applied to antfu/antfu)",
+   "date": "2026-12-09",
+   "score": null,
+   "tags": [
+    "github-profile",
+    "template"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "GoogleChrome/modern-web-guidance",
+   "url": "https://github.com/GoogleChrome/modern-web-guidance",
+   "desc": "Fastest-growing GitHub repo from the reel; no description recorded in sources",
+   "category": "Design & UI",
+   "source": "@artofthepossible.ai 6 fastest-growing GitHub repos reel (Nov 29)",
+   "date": "2026-11-30",
+   "score": null,
+   "tags": [
+    "github",
+    "github-repo",
+    "web"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "GSAP",
+   "url": "https://gsap.com",
+   "desc": "JavaScript animation library for modern sites and scroll-driven 3D showcases.",
+   "category": "Design & UI",
+   "source": "playbook 06-design-vibe-coding",
+   "date": null,
+   "score": null,
+   "tags": [
+    "animation"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "Hairline",
+   "url": null,
+   "desc": "Claude UI-design plugin from @nick_saraev's '5 design systems' list (creator claims unverified)",
+   "category": "Design & UI",
+   "source": "@nick_saraev 5 design systems reel",
+   "date": "2026-12-02",
+   "score": null,
+   "tags": [
+    "claude",
+    "design-plugin",
+    "url-unverified"
+   ],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "Hallmark",
+   "url": "https://github.com/Nutlope/hallmark",
+   "desc": "Claude UI-design plugin from @nick_saraev's '5 design systems' list (creator claims unverified)",
+   "category": "Design & UI",
+   "source": "@nick_saraev 5 design systems reel",
+   "date": "2026-12-02",
+   "score": null,
+   "tags": [
+    "claude",
+    "design-plugin",
+    "url-unverified"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "HorizonX",
+   "url": null,
+   "desc": "Animated shaders/textures/3D mockups UI library (link gated, unverified)",
+   "category": "Design & UI",
+   "source": "@artofthepossible.ai 10 UI libraries list + @nateherkai/@stopslopai 10 reference sites",
+   "date": "2026-12-20",
+   "score": null,
+   "tags": [
+    "ui-library",
+    "reference",
+    "url-unverified"
+   ],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "Hover.dev",
+   "url": "https://hover.dev",
+   "desc": "Design/UI reference site from @nateherkai list",
+   "category": "Design & UI",
+   "source": "@artofthepossible.ai 10 UI libraries list + @nateherkai/@stopslopai 10 reference sites",
+   "date": "2026-12-20",
+   "score": null,
+   "tags": [
+    "ui-library",
+    "reference"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "ibelick/ui-skills",
+   "url": "https://github.com/ibelick/ui-skills",
+   "desc": "Skills for design engineers \u2014 the design rules pros follow (spacing, motion, accessibility) so agent-built apps stop looking like generic AI output.",
+   "category": "Design & UI",
+   "source": "playbook github-repos \u2014 Sep 27 \u2014 @sebastianhardy_ \"5 guardrail repos before your agent writes another line\" (Sebastian Hardy)",
+   "date": "2026-09-27",
+   "score": 7.5,
+   "tags": [
+    "agent",
+    "design",
+    "github",
+    "scored",
+    "skill"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "interfacelineage.com",
+   "url": "https://interfacelineage.com",
+   "desc": "Free UI/UX design resource (domain from a post comment, not legible on slide)",
+   "category": "Design & UI",
+   "source": "@uixwithcoffee 8 free UI/UX design resources carousel (7 named)",
+   "date": "2026-12-14",
+   "score": null,
+   "tags": [
+    "design-resource"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Kobra",
+   "url": null,
+   "desc": "Motion components with sound, built for shadcn (link gated, unverified)",
+   "category": "Design & UI",
+   "source": "@artofthepossible.ai 10 UI libraries list + @nateherkai/@stopslopai 10 reference sites",
+   "date": "2026-12-20",
+   "score": null,
+   "tags": [
+    "ui-library",
+    "reference",
+    "url-unverified"
+   ],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "libraries.dev",
+   "url": "https://libraries.dev",
+   "desc": "Free UI/UX design resource; glowing AI effects UI library (also in 10 UI libraries list)",
+   "category": "Design & UI",
+   "source": "@uixwithcoffee carousel + @artofthepossible.ai 10 UI libraries list",
+   "date": "2026-12-14",
+   "score": null,
+   "tags": [
+    "design-resource"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "LottieFiles free animations",
+   "url": "https://lottiefiles.com/free-animations",
+   "desc": "Ready-made animations",
+   "category": "Design & UI",
+   "source": "@cooper.simson design/motion sites reel (extracted Nov 27)",
+   "date": "2026-11-27",
+   "score": null,
+   "tags": [
+    "design",
+    "motion",
+    "reference"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Lovable",
+   "url": "https://lovable.dev",
+   "desc": "AI app builder used in project-based AI onboarding builds.",
+   "category": "Design & UI",
+   "source": "playbook 09-learn",
+   "date": null,
+   "score": null,
+   "tags": [
+    "vibe-coding"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "ls.graphics",
+   "url": "https://ls.graphics",
+   "desc": "Free UI/UX design resource (domain from a post comment, not legible on slide)",
+   "category": "Design & UI",
+   "source": "@uixwithcoffee 8 free UI/UX design resources carousel (7 named)",
+   "date": "2026-12-14",
+   "score": null,
+   "tags": [
+    "design-resource"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Manus AI",
+   "url": "https://manus.ai",
+   "desc": "AI agent used to generate the nine named UI design languages for vibe-coding.",
+   "category": "Design & UI",
+   "source": "playbook 06-design-vibe-coding",
+   "date": null,
+   "score": null,
+   "tags": [
+    "agent",
+    "design"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "Mobbin",
+   "url": "https://mobbin.com",
+   "desc": "Real app UI reference library for de-genericizing vibe-coded apps.",
+   "category": "Design & UI",
+   "source": "playbook 06-design-vibe-coding",
+   "date": null,
+   "score": null,
+   "tags": [
+    "ui-reference"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "Motion",
+   "url": "https://motion.dev",
+   "desc": "Animation library for modern web UIs.",
+   "category": "Design & UI",
+   "source": "playbook 06-design-vibe-coding",
+   "date": null,
+   "score": null,
+   "tags": [
+    "animation"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "nateherkai/scroll-craft",
+   "url": "https://github.com/nateherkai/scroll-craft",
+   "desc": "Design skill",
+   "category": "Design & UI",
+   "source": "Nate Herk (@nateherkai) 5 Claude Code skills worth installing",
+   "date": "2026-12-25",
+   "score": null,
+   "tags": [
+    "skill",
+    "github"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "open-foundry.com",
+   "url": "https://open-foundry.com",
+   "desc": "Free UI/UX design resource (domain from a post comment, not legible on slide)",
+   "category": "Design & UI",
+   "source": "@uixwithcoffee 8 free UI/UX design resources carousel (7 named)",
+   "date": "2026-12-14",
+   "score": null,
+   "tags": [
+    "design-resource"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "OrbUI",
+   "url": "https://orbui.dev",
+   "desc": "Design/UI reference site from @nateherkai list",
+   "category": "Design & UI",
+   "source": "@artofthepossible.ai 10 UI libraries list + @nateherkai/@stopslopai 10 reference sites",
+   "date": "2026-12-20",
+   "score": null,
+   "tags": [
+    "ui-library",
+    "reference"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "OriginKit",
+   "url": "https://www.originkit.dev",
+   "desc": "Design/UI reference site from @nateherkai list",
+   "category": "Design & UI",
+   "source": "@artofthepossible.ai 10 UI libraries list + @nateherkai/@stopslopai 10 reference sites",
+   "date": "2026-12-20",
+   "score": null,
+   "tags": [
+    "ui-library",
+    "reference"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Paper Shaders",
+   "url": "https://shaders.paper.design",
+   "desc": "Shader reference site from @nateherkai list",
+   "category": "Design & UI",
+   "source": "@artofthepossible.ai 10 UI libraries list + @nateherkai/@stopslopai 10 reference sites",
+   "date": "2026-12-20",
+   "score": null,
+   "tags": [
+    "ui-library",
+    "reference"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "pbakaus/impeccable",
+   "url": "https://github.com/pbakaus/impeccable",
+   "desc": "A design language that gives your AI coding agent taste \u2014 what it builds looks designed instead of generic.",
+   "category": "Design & UI",
+   "source": "playbook github-repos \u2014 This week \u2014 @lasthumannode \"GitHub's Most Starred\" (Sep 28 \u2013 Oct 4)",
+   "date": "2026-10-04",
+   "score": 7.0,
+   "tags": [
+    "agent",
+    "design",
+    "design-skill",
+    "github",
+    "github-repo",
+    "scored"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "React Spring",
+   "url": "https://react-spring.dev",
+   "desc": "Spring-physics animation library for React.",
+   "category": "Design & UI",
+   "source": "playbook 06-design-vibe-coding",
+   "date": null,
+   "score": null,
+   "tags": [
+    "animation",
+    "react"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "recent.design",
+   "url": "https://recent.design",
+   "desc": "Motion/design references",
+   "category": "Design & UI",
+   "source": "@cooper.simson design/motion sites reel (extracted Nov 27)",
+   "date": "2026-11-27",
+   "score": null,
+   "tags": [
+    "design",
+    "motion",
+    "reference"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "scrollshaders.com",
+   "url": "https://scrollshaders.com",
+   "desc": "Animated backgrounds / scroll shaders",
+   "category": "Design & UI",
+   "source": "@cooper.simson design/motion sites reel (extracted Nov 27)",
+   "date": "2026-11-27",
+   "score": null,
+   "tags": [
+    "design",
+    "motion",
+    "reference"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "scrolltide.co",
+   "url": "https://scrolltide.co",
+   "desc": "Copy-paste scroll prompts",
+   "category": "Design & UI",
+   "source": "@cooper.simson design/motion sites reel (extracted Nov 27)",
+   "date": "2026-11-27",
+   "score": null,
+   "tags": [
+    "design",
+    "motion",
+    "reference"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "styles.refero.design",
+   "url": "https://styles.refero.design",
+   "desc": "DESIGN.md style files",
+   "category": "Design & UI",
+   "source": "@cooper.simson design/motion sites reel (extracted Nov 27)",
+   "date": "2026-11-27",
+   "score": null,
+   "tags": [
+    "design",
+    "motion",
+    "reference"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "thesysdev/openui",
+   "url": "https://github.com/thesysdev/openui",
+   "desc": "Open-source library of design components for generative UI (owner likely but unconfirmed)",
+   "category": "Design & UI",
+   "source": "@artofthepossible.ai 7 fastest-growing AI tools reel (Dec 17)",
+   "date": "2026-12-19",
+   "score": null,
+   "tags": [
+    "generative-ui",
+    "owner-unconfirmed",
+    "github"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "transitions.dev",
+   "url": "https://transitions.dev",
+   "desc": "Transitions library built for agent-generated UIs.",
+   "category": "Design & UI",
+   "source": "playbook 06-design-vibe-coding",
+   "date": "2026-12-20",
+   "score": null,
+   "tags": [
+    "reference",
+    "transitions",
+    "ui",
+    "ui-library"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "tt-a1i/archify",
+   "url": "https://github.com/tt-a1i/archify",
+   "desc": "Turns any idea, plan, or codebase into a beautiful interactive diagram \u2014 shipped as an agent skill for Claude Code, Codex, and more.",
+   "category": "Design & UI",
+   "source": "playbook github-repos \u2014 Sep 25 \u2014 @entrenology \"5 open-source AI projects exploding\" (Entrenology)",
+   "date": "2026-09-25",
+   "score": 7.5,
+   "tags": [
+    "agent",
+    "diagram",
+    "diagrams",
+    "github",
+    "github-repo",
+    "scored",
+    "skill"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "Unslop",
+   "url": null,
+   "desc": "Claude UI-design plugin from @nick_saraev's '5 design systems' list (creator claims unverified)",
+   "category": "Design & UI",
+   "source": "@nick_saraev 5 design systems reel",
+   "date": "2026-12-02",
+   "score": null,
+   "tags": [
+    "claude",
+    "design-plugin",
+    "url-unverified"
+   ],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "Aaryan-Kapoor/it",
+   "url": "https://github.com/Aaryan-Kapoor/it",
+   "desc": "Agent puts a live interactive page on a screen you own and routes taps/clicks back into conversation",
+   "category": "Dev tools & CI",
+   "source": "Reel DgV00kAKCq6 repo identification",
+   "date": "2026-11-30",
+   "score": null,
+   "tags": [
+    "description-unverified",
+    "github",
+    "github-repo",
+    "interactive-ui"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Agnost AI",
+   "url": "https://agnost.ai/",
+   "desc": "Agent monitoring",
+   "category": "Dev tools & CI",
+   "source": "@taayjus 30 tools reel",
+   "date": "2026-12-27",
+   "score": null,
+   "tags": [
+    "ship",
+    "monitoring",
+    "url-unverified"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Aikido",
+   "url": "https://www.aikido.dev",
+   "desc": "Security platform; via Trag, turns past PR comments into enforceable review rules for agents.",
+   "category": "Dev tools & CI",
+   "source": "playbook 01-claude-code-agents",
+   "date": null,
+   "score": null,
+   "tags": [
+    "security",
+    "code-review"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "Aikido / Trag",
+   "url": null,
+   "desc": "Review-history mining: ingest past PRs, mine repeat patterns, plain-English rules, CI enforcement",
+   "category": "Dev tools & CI",
+   "source": "@aikidosecurity sponsored video mechanism",
+   "date": "2026-10-11",
+   "score": null,
+   "tags": [
+    "code-review"
+   ],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "alibaba/open-code-review",
+   "url": "https://github.com/alibaba/open-code-review",
+   "desc": "Fastest-growing GitHub repo from the reel; no description recorded in sources",
+   "category": "Dev tools & CI",
+   "source": "@artofthepossible.ai 6 fastest-growing GitHub repos reel (Nov 29)",
+   "date": "2026-11-30",
+   "score": null,
+   "tags": [
+    "code-review",
+    "github",
+    "github-repo"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "astral-sh/uv",
+   "url": "https://github.com/astral-sh/uv",
+   "desc": "Rust-based Python package/project manager from the Ruff makers.",
+   "category": "Dev tools & CI",
+   "source": "deep-dives/hybrid-search-retrieval",
+   "date": null,
+   "score": null,
+   "tags": [
+    "python",
+    "packaging"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "Aucert",
+   "url": "https://www.aucert.ai/",
+   "desc": "Mobile QA",
+   "category": "Dev tools & CI",
+   "source": "@taayjus 30 tools reel",
+   "date": "2026-12-27",
+   "score": null,
+   "tags": [
+    "ship",
+    "qa",
+    "mobile",
+    "url-unverified"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "backnotprop/plannotator",
+   "url": "https://github.com/backnotprop/plannotator",
+   "desc": "Fastest-growing GitHub repo from the reel; no description recorded in sources",
+   "category": "Dev tools & CI",
+   "source": "@artofthepossible.ai 6 fastest-growing GitHub repos reel (Nov 29)",
+   "date": "2026-11-30",
+   "score": null,
+   "tags": [
+    "github",
+    "github-repo"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Cloudflare anti-slop repo",
+   "url": null,
+   "desc": "Anti-slop rules repo (~100 rules, figure unverified)",
+   "category": "Dev tools & CI",
+   "source": "@andros.in.tech / Dexter Horthy '12-Factor Factories' reel",
+   "date": "2026-12-09",
+   "score": null,
+   "tags": [
+    "anti-slop",
+    "lint",
+    "url-unverified"
+   ],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "coldteadotai/pr-walkthrough",
+   "url": "https://github.com/coldteadotai/pr-walkthrough",
+   "desc": "Open-source interactive walkthrough shipped with every PR.",
+   "category": "Dev tools & CI",
+   "source": "playbook 08-tools-apis",
+   "date": null,
+   "score": null,
+   "tags": [
+    "pr",
+    "review"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "dmmulroy/anti-slop",
+   "url": "https://github.com/dmmulroy/anti-slop",
+   "desc": "Opinionated Oxlint rules that reject low-evidence TypeScript/JavaScript patterns \u2014 catches the lazy shortcuts AI loves to write before they land.",
+   "category": "Dev tools & CI",
+   "source": "playbook github-repos \u2014 Sep 27 \u2014 @sebastianhardy_ \"5 guardrail repos before your agent writes another line\" (Sebastian Hardy)",
+   "date": "2026-09-27",
+   "score": 7.0,
+   "tags": [
+    "github",
+    "scored"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "Dune",
+   "url": null,
+   "desc": "Lauren Tan's Electron framework (not public): one folder per feature, strict import bans",
+   "category": "Dev tools & CI",
+   "source": "Lauren Tan All Code Is Slop talk",
+   "date": "2026-11-17",
+   "score": null,
+   "tags": [
+    "framework"
+   ],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "elementalsouls/Claude-BugHunter",
+   "url": "https://github.com/elementalsouls/Claude-BugHunter",
+   "desc": "Bug-hunting agent repo from Nov 25 ranked list",
+   "category": "Dev tools & CI",
+   "source": "@charlieautomates 10 fastest-growing Claude repos",
+   "date": "2026-11-25",
+   "score": null,
+   "tags": [
+    "github-repo"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Factory ESLint plugin",
+   "url": null,
+   "desc": "Factory's ESLint plugin for anti-slop enforcement",
+   "category": "Dev tools & CI",
+   "source": "@andros.in.tech / Dexter Horthy '12-Factor Factories' reel",
+   "date": "2026-12-09",
+   "score": null,
+   "tags": [
+    "eslint",
+    "anti-slop",
+    "url-unverified"
+   ],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "Glitch-Cat-Club/glitch-skills",
+   "url": "https://github.com/Glitch-Cat-Club/glitch-skills",
+   "desc": "Ask \"what happens when I\u2026?\" about your own project and get a page with the real screens, every hidden step in order, and the code behind each step (file + line, click\u2026",
+   "category": "Dev tools & CI",
+   "source": "playbook github-repos \u2014 Oct 8 \u2014 @kem_glitch \"glitch-walk\" (Kem @ GlitchCatClub)",
+   "date": "2026-10-08",
+   "score": 4.5,
+   "tags": [
+    "github",
+    "github-repo",
+    "scored",
+    "skill"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "Graphide",
+   "url": "http://graphide.com",
+   "desc": "CI",
+   "category": "Dev tools & CI",
+   "source": "@taayjus 30 tools reel",
+   "date": "2026-12-27",
+   "score": null,
+   "tags": [
+    "ship",
+    "ci",
+    "url-unverified"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "honojs/hono",
+   "url": "https://github.com/honojs/hono",
+   "desc": "Web framework repo from techwith.ram set",
+   "category": "Dev tools & CI",
+   "source": "@techwith.ram 8 open-source repos",
+   "date": "2026-10-18",
+   "score": 5.5,
+   "tags": [
+    "github-repo"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "ifixai-ai/iFixAi",
+   "url": "https://github.com/ifixai-ai/iFixAi",
+   "desc": "Independent auditing for AI agents \u2014 45 inspections (32 core across fabrication, manipulation, deception, unpredictability, opacity + 13 extended for sabotage,\u2026",
+   "category": "Dev tools & CI",
+   "source": "playbook github-repos \u2014 Oct 9 \u2014 @replace.so \"9 repos worth trying\" (Replace.so)",
+   "date": "2026-10-09",
+   "score": 6.0,
+   "tags": [
+    "agent",
+    "audit",
+    "ci",
+    "github",
+    "github-repo",
+    "scored"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "Infisical/infisical",
+   "url": "https://github.com/Infisical/infisical",
+   "desc": "Secure vault for passwords and API keys when giving AI access to tools",
+   "category": "Dev tools & CI",
+   "source": "@artofthepossible.ai 7 fastest-growing AI tools reel (Dec 17)",
+   "date": "2026-12-19",
+   "score": null,
+   "tags": [
+    "secrets",
+    "vault",
+    "github"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "LaunchDarkly",
+   "url": null,
+   "desc": "Feature-flag system so agents can try things and measure them",
+   "category": "Dev tools & CI",
+   "source": "@andros.in.tech / Dexter Horthy '12-Factor Factories' reel",
+   "date": "2026-12-09",
+   "score": null,
+   "tags": [
+    "feature-flags",
+    "url-unverified"
+   ],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "Linear",
+   "url": "https://linear.app",
+   "desc": "Tracks work; system of record (also @ai.native.founder factory)",
+   "category": "Dev tools & CI",
+   "source": "@taayjus 30 tools reel",
+   "date": "2026-12-27",
+   "score": null,
+   "tags": [
+    "build",
+    "issue-tracking"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "morluto/rea",
+   "url": "https://github.com/morluto/rea",
+   "desc": "\"Reverse engineer anything with agents, from app behavior down to native binaries.\" One local MCP server (+ CLI + agent skill) that gives any MCP-capable coding agent\u2026",
+   "category": "Dev tools & CI",
+   "source": "playbook github-repos \u2014 Oct 11 \u2014 direct share: morluto/rea (deep dive)",
+   "date": "2026-10-11",
+   "score": 8.0,
+   "tags": [
+    "agent",
+    "github",
+    "github-repo",
+    "mcp",
+    "reverse-engineering",
+    "scored",
+    "skill"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "MxCorpIn/Repolyze",
+   "url": "https://github.com/MxCorpIn/Repolyze",
+   "desc": "Analyzes a GitHub repo into actionable insights, visual diagrams, and exportable reports \u2014 AI breakdown of code quality, architecture, and health signals.",
+   "category": "Dev tools & CI",
+   "source": "playbook github-repos \u2014 Sep 29 \u2014 @okaashish \"8 Free GitHub Repos Going Viral\" (Aashish Pahwa)",
+   "date": "2026-09-29",
+   "score": 5.0,
+   "tags": [
+    "diagram",
+    "github",
+    "github-repo",
+    "scored"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "NVIDIA/SkillSpector",
+   "url": "https://github.com/NVIDIA/SkillSpector",
+   "desc": "NVIDIA's security scanner for AI agent skills \u2014 detects vulnerabilities, malicious patterns, prompt injection, and data exfiltration before you install a skill.",
+   "category": "Dev tools & CI",
+   "source": "playbook github-repos \u2014 Sep 27 \u2014 @sebastianhardy_ \"5 guardrail repos before your agent writes another line\" (Sebastian Hardy)",
+   "date": "2026-09-27",
+   "score": 9.0,
+   "tags": [
+    "agent",
+    "github",
+    "github-repo",
+    "guardrails",
+    "scored",
+    "security",
+    "skill"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "Playwright",
+   "url": null,
+   "desc": "Browser automation used for agent verification with screenshot proof (Pocock x Tan pattern)",
+   "category": "Dev tools & CI",
+   "source": "@artofthepossible.ai Pocock/Tan reel",
+   "date": "2026-10-09",
+   "score": null,
+   "tags": [
+    "testing",
+    "verification"
+   ],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "Playwright fuzz harness pattern",
+   "url": null,
+   "desc": "Scripted Playwright fuzz harness in CI filing bug reports (Lauren Tan fuzz-fix-auto-merge pattern mapped to Copilot)",
+   "category": "Dev tools & CI",
+   "source": "Lauren Tan 'All Code Is Slop (Except Mine)' clip via @itisjiwan",
+   "date": "2026-12-20",
+   "score": null,
+   "tags": [
+    "fuzzing",
+    "ci",
+    "verification"
+   ],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "pocketbase/pocketbase",
+   "url": "https://github.com/pocketbase/pocketbase",
+   "desc": "Single-binary backend/database, MIT",
+   "category": "Dev tools & CI",
+   "source": "@techwith.ram 8 open-source repos",
+   "date": "2026-10-18",
+   "score": 7.5,
+   "tags": [
+    "github-repo"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "PostHog",
+   "url": null,
+   "desc": "Feature-flag system so agents can try things and measure them",
+   "category": "Dev tools & CI",
+   "source": "@andros.in.tech / Dexter Horthy '12-Factor Factories' reel",
+   "date": "2026-12-09",
+   "score": null,
+   "tags": [
+    "feature-flags",
+    "analytics",
+    "url-unverified"
+   ],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "public-apis/public-apis",
+   "url": "https://github.com/public-apis/public-apis",
+   "desc": "Directory of free APIs for everything \u2014 check before scraping or buying tiers.",
+   "category": "Dev tools & CI",
+   "source": "playbook 08-tools-apis",
+   "date": null,
+   "score": null,
+   "tags": [
+    "apis",
+    "directory"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "reticlehq/reticle",
+   "url": "https://github.com/reticlehq/reticle",
+   "desc": "\"Jev-style machine-native runtime perception\" \u2014 opens your real app and verifies what the agent claims it built, instead of trusting \"done.\"",
+   "category": "Dev tools & CI",
+   "source": "playbook github-repos \u2014 Sep 27 \u2014 @sebastianhardy_ \"5 guardrail repos before your agent writes another line\" (Sebastian Hardy)",
+   "date": "2026-09-27",
+   "score": 7.0,
+   "tags": [
+    "agent",
+    "github",
+    "jev",
+    "scored"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "Rystic",
+   "url": "https://www.rystic.ai",
+   "desc": "Testing against simulated APIs",
+   "category": "Dev tools & CI",
+   "source": "@taayjus 30 tools reel",
+   "date": "2026-12-27",
+   "score": null,
+   "tags": [
+    "ship",
+    "testing",
+    "url-unverified"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "SlopCodeBench",
+   "url": null,
+   "desc": "Python anti-slop rules/benchmark mentioned in reel",
+   "category": "Dev tools & CI",
+   "source": "@andros.in.tech / Dexter Horthy '12-Factor Factories' reel",
+   "date": "2026-12-09",
+   "score": null,
+   "tags": [
+    "benchmark",
+    "anti-slop",
+    "url-unverified"
+   ],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "Statsig",
+   "url": null,
+   "desc": "Feature-flag system so agents can try things and measure them",
+   "category": "Dev tools & CI",
+   "source": "@andros.in.tech / Dexter Horthy '12-Factor Factories' reel",
+   "date": "2026-12-09",
+   "score": null,
+   "tags": [
+    "feature-flags",
+    "url-unverified"
+   ],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "tangleml (Tangle)",
+   "url": "https://tangleml.com",
+   "desc": "Shopify's open-source experimentation / self-improving-loop platform.",
+   "category": "Dev tools & CI",
+   "source": "playbook 03 + deep-dives/tangleml",
+   "date": null,
+   "score": null,
+   "tags": [
+    "experimentation",
+    "mlops",
+    "self-improving"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "uv",
+   "url": null,
+   "desc": "Astral Python package/runner tool used across builds",
+   "category": "Dev tools & CI",
+   "source": "@datasciencebrain hybrid-search carousel",
+   "date": "2026-10-17",
+   "score": null,
+   "tags": [
+    "python"
+   ],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "Vorflux",
+   "url": "https://vorflux.com/",
+   "desc": "Ticket-to-PR",
+   "category": "Dev tools & CI",
+   "source": "@taayjus 30 tools reel",
+   "date": "2026-12-27",
+   "score": null,
+   "tags": [
+    "ship",
+    "pr",
+    "url-unverified"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Adside",
+   "url": "https://www.adside.ai/",
+   "desc": "Ads",
+   "category": "Growth & sales",
+   "source": "@taayjus 30 tools reel",
+   "date": "2026-12-27",
+   "score": null,
+   "tags": [
+    "launch",
+    "ads",
+    "url-unverified"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "AgriciDaniel/claude-seo",
+   "url": "https://github.com/AgriciDaniel/claude-seo",
+   "desc": "Claude SEO skill/repo from Nov 25 ranked list",
+   "category": "Growth & sales",
+   "source": "@charlieautomates 10 fastest-growing Claude repos",
+   "date": "2026-11-25",
+   "score": null,
+   "tags": [
+    "github-repo"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Caretta",
+   "url": "https://www.caretta.so/about",
+   "desc": "Live calls",
+   "category": "Growth & sales",
+   "source": "@taayjus 30 tools reel",
+   "date": "2026-12-27",
+   "score": null,
+   "tags": [
+    "learn-sell",
+    "calls",
+    "url-unverified"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Fixture",
+   "url": "https://www.fixture.ai/",
+   "desc": "Sales tool",
+   "category": "Growth & sales",
+   "source": "@taayjus 30 tools reel",
+   "date": "2026-12-27",
+   "score": null,
+   "tags": [
+    "learn-sell",
+    "sales",
+    "url-unverified"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Frontrunner",
+   "url": "https://usefr.com/",
+   "desc": "Demand signals",
+   "category": "Growth & sales",
+   "source": "@taayjus 30 tools reel",
+   "date": "2026-12-27",
+   "score": null,
+   "tags": [
+    "learn-sell",
+    "signals",
+    "url-unverified"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Gojiberry",
+   "url": "https://gojiberry.ai/features/buying-signals",
+   "desc": "Buying signals",
+   "category": "Growth & sales",
+   "source": "@taayjus 30 tools reel",
+   "date": "2026-12-27",
+   "score": null,
+   "tags": [
+    "find-buyers",
+    "signals",
+    "url-unverified"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "HeyReach",
+   "url": "https://www.heyreach.io/",
+   "desc": "LinkedIn outreach",
+   "category": "Growth & sales",
+   "source": "@taayjus 30 tools reel",
+   "date": "2026-12-27",
+   "score": null,
+   "tags": [
+    "find-buyers",
+    "linkedin",
+    "url-unverified"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Jakeschincariol/instagram-agent-skill",
+   "url": "https://github.com/Jakeschincariol/instagram-agent-skill",
+   "desc": "Instagram agent skill",
+   "category": "Growth & sales",
+   "source": "@charlieautomates 10 fastest-growing Claude repos",
+   "date": "2026-11-25",
+   "score": null,
+   "tags": [
+    "github-repo"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Native",
+   "url": "https://native.no/solutions/instagram-ads",
+   "desc": "Campaigns",
+   "category": "Growth & sales",
+   "source": "@taayjus 30 tools reel",
+   "date": "2026-12-27",
+   "score": null,
+   "tags": [
+    "launch",
+    "campaigns",
+    "url-unverified"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Origami",
+   "url": "https://origami.chat/",
+   "desc": "Finds prospects",
+   "category": "Growth & sales",
+   "source": "@taayjus 30 tools reel",
+   "date": "2026-12-27",
+   "score": null,
+   "tags": [
+    "find-buyers",
+    "prospecting",
+    "url-unverified"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Overheard",
+   "url": "https://withoverheard.com",
+   "desc": "Customer interviews",
+   "category": "Growth & sales",
+   "source": "@taayjus 30 tools reel",
+   "date": "2026-12-27",
+   "score": null,
+   "tags": [
+    "learn-sell",
+    "interviews",
+    "url-unverified"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Ploid",
+   "url": "http://ploid.com/",
+   "desc": "People data",
+   "category": "Growth & sales",
+   "source": "@taayjus 30 tools reel",
+   "date": "2026-12-27",
+   "score": null,
+   "tags": [
+    "learn-sell",
+    "people-data",
+    "url-unverified"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Theo",
+   "url": "https://theo.site/product",
+   "desc": "Websites",
+   "category": "Growth & sales",
+   "source": "@taayjus 30 tools reel",
+   "date": "2026-12-27",
+   "score": null,
+   "tags": [
+    "launch",
+    "websites",
+    "url-unverified"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "TryNearby",
+   "url": "https://trynearby.com/",
+   "desc": "Local creators",
+   "category": "Growth & sales",
+   "source": "@taayjus 30 tools reel",
+   "date": "2026-12-27",
+   "score": null,
+   "tags": [
+    "launch",
+    "creators",
+    "url-unverified"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "All Code Is Slop (Except Mine) \u2014 Lauren Tan talk",
+   "url": "https://youtube.com/watch?v=O_zcc6Xl12g",
+   "desc": "Full talk: runtime verification, feature maps, custom CLIs inside skills",
+   "category": "Learning & reference",
+   "source": "Lauren Tan clip via @itisjiwan",
+   "date": "2026-12-25",
+   "score": null,
+   "tags": [
+    "talk",
+    "verification"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "definitive-opensource",
+   "url": null,
+   "desc": "Human-vetted map of 840 usable open-source apps with platform lists, active/abandoned tags, security alerts; owner not recorded",
+   "category": "Learning & reference",
+   "source": "Instagram reel Matt shared",
+   "date": "2026-10-06",
+   "score": 7.0,
+   "tags": [
+    "discovery"
+   ],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "GlitchcatClub Lab",
+   "url": "https://glitchcatclub.com/lab/",
+   "desc": "@kem_glitch artefact page where his reel repos/artefacts live",
+   "category": "Learning & reference",
+   "source": "@kem_glitch catalog",
+   "date": "2026-10-02",
+   "score": null,
+   "tags": [
+    "kem-glitch",
+    "artefacts"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Inkling Journals",
+   "url": null,
+   "desc": "Desktop ideation tool: thoughts as cards connected into mindmaps/flowcharts; no public GitHub repo, access gated",
+   "category": "Learning & reference",
+   "source": "@inklingjournals post extraction",
+   "date": "2026-12-20",
+   "score": null,
+   "tags": [
+    "ideation",
+    "mindmap",
+    "url-unverified"
+   ],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "karpathy/nanochat",
+   "url": "https://github.com/karpathy/nanochat",
+   "desc": "\"The best ChatGPT that $100 can buy\" \u2014 the simplest experimental harness for training LLMs end to end: tokenizer, pretraining, SFT, RL, chat, in one hackable codebase.",
+   "category": "Learning & reference",
+   "source": "playbook github-repos \u2014 Nov 7 \u2014 @princegupta.ai \"Train your own ChatGPT for under $50\" (Prince Gupta)",
+   "date": "2026-11-07",
+   "score": 8.0,
+   "tags": [
+    "github",
+    "github-repo",
+    "llm",
+    "scored",
+    "token",
+    "training"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "kju4q/ai-weekend-builds",
+   "url": "https://github.com/kju4q/ai-weekend-builds",
+   "desc": "Vol 8 five weekend AI projects (agent flight recorder, codebase-as-rooms, local mentor, year-as-3D-city, diffusion on own photos); specs/prompts/guides, starter code unrun, no license",
+   "category": "Learning & reference",
+   "source": "@qendresahhoti five weekend AI projects",
+   "date": "2026-12-26",
+   "score": null,
+   "tags": [
+    "weekend-projects",
+    "github"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Mike's Checks",
+   "url": "https://checks.every.to/p/mikes-checks",
+   "desc": "Benchmark of models on real knowledge-work tasks rather than synthetic tests.",
+   "category": "Learning & reference",
+   "source": "playbook 01-claude-code-agents",
+   "date": null,
+   "score": null,
+   "tags": [
+    "benchmark",
+    "evals"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "Multi-harness RL guide",
+   "url": "https://huggingface.co/spaces/AdithyaSK/multi-harness-rl",
+   "desc": "HF + Liquid AI guide: OpenEnv + capture proxy + Harbor + TRL Async GRPO across harnesses",
+   "category": "Learning & reference",
+   "source": "playbook 01 (@qendresahhoti)",
+   "date": "2026-10-12",
+   "score": null,
+   "tags": [
+    "benchmark",
+    "harness",
+    "rl"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "mustbeperfect/definitive-opensource",
+   "url": "https://github.com/mustbeperfect/definitive-opensource",
+   "desc": "A human-vetted map of 840 open-source apps you can actually use \u2014 AI, chat, editors, media, productivity \u2014 with Windows/macOS/Linux/self-hosted lists,\u2026",
+   "category": "Learning & reference",
+   "source": "playbook github-repos \u2014 Oct 2 \u2014 @marc.kaz \"definitive-opensource\" (Marc Kaz)",
+   "date": "2026-10-02",
+   "score": 7.0,
+   "tags": [
+    "github",
+    "scored"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "public-apis",
+   "url": null,
+   "desc": "Named repo/tool behind one of Matt's 39 saved AI-tooling reels; owner not recorded",
+   "category": "Learning & reference",
+   "source": "Instagram saves tooling page",
+   "date": "2026-10-03",
+   "score": null,
+   "tags": [
+    "api-directory"
+   ],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "rohitg00/ai-engineering-from-scratch",
+   "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+   "desc": "A free, structured path from zero to shipping real AI projects \u2014 learn it, build it, share it.",
+   "category": "Learning & reference",
+   "source": "playbook github-repos \u2014 This week \u2014 @lasthumannode \"GitHub's Most Starred\" (Sep 28 \u2013 Oct 4)",
+   "date": "2026-10-04",
+   "score": 8.0,
+   "tags": [
+    "curriculum",
+    "github",
+    "github-repo",
+    "scored"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "Stride (Oliver Merrick)",
+   "url": null,
+   "desc": "12-week planning system: goal to projects to weekly sprints to daily top 3, five linked Notion databases read by AI tools",
+   "category": "Learning & reference",
+   "source": "Oliver Merrick Stride reuse question",
+   "date": "2026-12-26",
+   "score": null,
+   "tags": [
+    "planning",
+    "notion",
+    "url-unverified"
+   ],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "VS Code Learn: Java",
+   "url": "https://aka.ms/VSCode/Learn-Java",
+   "desc": "Microsoft's VS Code Java learning path, idea to agent-ready.",
+   "category": "Learning & reference",
+   "source": "playbook 01-claude-code-agents",
+   "date": null,
+   "score": null,
+   "tags": [
+    "vscode",
+    "java"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "Astra 6.3",
+   "url": null,
+   "desc": "Used by @martinczachor to bring point clouds to life in Blender",
+   "category": "Media & creative",
+   "source": "Point-cloud art DIY recipe (@martinczachor)",
+   "date": "2026-12-24",
+   "score": null,
+   "tags": [
+    "point-cloud",
+    "url-unverified"
+   ],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "Blender",
+   "url": null,
+   "desc": "Import/animate PLY point clouds with geometry nodes for point-cloud art",
+   "category": "Media & creative",
+   "source": "Point-cloud art DIY recipe (@martinczachor)",
+   "date": "2026-12-24",
+   "score": null,
+   "tags": [
+    "point-cloud",
+    "url-unverified"
+   ],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "chrieke/prettymapp",
+   "url": "https://github.com/chrieke/prettymapp",
+   "desc": "\"Create beautiful maps from OpenStreetMap data\" \u2014 a rewrite of prettymaps tuned for speed, plus a Streamlit webapp (hosted demo at prettymapp.streamlit.app) and a\u2026",
+   "category": "Media & creative",
+   "source": "playbook github-repos \u2014 Nov 20 \u2014 @geospatial.bff \"Making Pretty Maps in Python\" (GeoSpatial AI)",
+   "date": "2026-11-20",
+   "score": 6.0,
+   "tags": [
+    "github",
+    "github-repo",
+    "maps",
+    "python",
+    "scored"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "debpalash/VoiceStudio",
+   "url": "https://github.com/debpalash/VoiceStudio",
+   "desc": "A free voice studio that runs fully on your own computer \u2014 voice cloning, dubbing, speech-to-text in 646 languages, no ElevenLabs bill.",
+   "category": "Media & creative",
+   "source": "playbook github-repos \u2014 This week \u2014 @lasthumannode \"GitHub's Most Starred\" (Sep 28 \u2013 Oct 4)",
+   "date": "2026-10-04",
+   "score": 6.0,
+   "tags": [
+    "github",
+    "github-repo",
+    "local-first",
+    "scored",
+    "voice"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "Depth Anything",
+   "url": null,
+   "desc": "Monocular depth estimation for point-cloud art DIY recipe",
+   "category": "Media & creative",
+   "source": "Point-cloud art DIY recipe (@martinczachor)",
+   "date": "2026-12-24",
+   "score": null,
+   "tags": [
+    "point-cloud",
+    "url-unverified"
+   ],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "DingoOz/helium-3d-composer-studio",
+   "url": "https://github.com/DingoOz/helium-3d-composer-studio",
+   "desc": "Early-alpha clone of Google Gemini Helium disco demo: voice/hum-driven browser DAW via local MCP",
+   "category": "Media & creative",
+   "source": "Gemini Helium disco demo follow-up",
+   "date": "2026-12-21",
+   "score": null,
+   "tags": [
+    "music",
+    "daw",
+    "mcp",
+    "github"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "dmtrKovalenko/fframes",
+   "url": "https://github.com/dmtrKovalenko/fframes",
+   "desc": "Video vibe-coding framework \u2014 write video in Rust and SVG, render on the GPU (Skia + FFmpeg).",
+   "category": "Media & creative",
+   "source": "playbook github-repos \u2014 Oct 9 \u2014 @replace.so \"9 repos worth trying\" (Replace.so)",
+   "date": "2026-10-09",
+   "score": 5.0,
+   "tags": [
+    "github",
+    "github-repo",
+    "scored",
+    "video"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "Fish Audio",
+   "url": null,
+   "desc": "Text-to-speech speaking layer in AI desk robot (~$0.002/response)",
+   "category": "Media & creative",
+   "source": "@casey.aicreates AI desk robot cost reel",
+   "date": "2026-12-02",
+   "score": null,
+   "tags": [
+    "tts",
+    "voice"
+   ],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "heygen-com/hyperframes",
+   "url": "https://github.com/heygen-com/hyperframes",
+   "desc": "Motion/video frames repo from Nov 25 ranked list",
+   "category": "Media & creative",
+   "source": "@charlieautomates 10 fastest-growing Claude repos",
+   "date": "2026-11-25",
+   "score": null,
+   "tags": [
+    "github-repo"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Hugging Face Spaces",
+   "url": "https://huggingface.co/spaces",
+   "desc": "Host interactive AI demos/Spaces alongside the code.",
+   "category": "Media & creative",
+   "source": "playbook 08-tools-apis",
+   "date": null,
+   "score": null,
+   "tags": [
+    "demos",
+    "hosting"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "img2threejs/img2threejs",
+   "url": "https://github.com/img2threejs/img2threejs",
+   "desc": "Image-to-Three.js repo from techwith.ram set",
+   "category": "Media & creative",
+   "source": "@techwith.ram 8 open-source repos",
+   "date": "2026-10-18",
+   "score": 4.5,
+   "tags": [
+    "github-repo"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "jamiepine/voicebox",
+   "url": "https://github.com/jamiepine/voicebox",
+   "desc": "The open-source AI voice studio \u2014 clone, dictate, create.",
+   "category": "Media & creative",
+   "source": "playbook github-repos \u2014 Sep 25 \u2014 @qendresahhoti \"5 infrastructure repos\" (Qendresa Hoti)",
+   "date": "2026-09-25",
+   "score": 6.5,
+   "tags": [
+    "github",
+    "github-repo",
+    "local-first",
+    "scored",
+    "voice"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "JDhruv14/line-art-animation",
+   "url": "https://github.com/JDhruv14/line-art-animation",
+   "desc": "Line-art animation repo from Nov 25 ranked list",
+   "category": "Media & creative",
+   "source": "@charlieautomates 10 fastest-growing Claude repos",
+   "date": "2026-11-25",
+   "score": null,
+   "tags": [
+    "github-repo"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "kajisho5/ffmpeg-skill",
+   "url": "https://github.com/kajisho5/ffmpeg-skill",
+   "desc": "FFmpeg skill for agents",
+   "category": "Media & creative",
+   "source": "@charlieautomates 10 fastest-growing Claude repos",
+   "date": "2026-11-25",
+   "score": null,
+   "tags": [
+    "github-repo"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Katha",
+   "url": "https://tellkatha.com/script-editor",
+   "desc": "Editing (film/video)",
+   "category": "Media & creative",
+   "source": "@taayjus 30 tools reel",
+   "date": "2026-12-27",
+   "score": null,
+   "tags": [
+    "launch",
+    "editing",
+    "url-unverified"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "leo.code.art Buy Me a Coffee",
+   "url": "https://buymeacoffee.com/leo.code.art",
+   "desc": "Support page for @leo.code.art",
+   "category": "Media & creative",
+   "source": "@leo.code.art links extraction",
+   "date": "2026-12-24",
+   "score": null,
+   "tags": [
+    "support"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "leo.code.art source site",
+   "url": "https://leo-code-art.vercel.app/?from=instagram",
+   "desc": "@leo.code.art ASCII art with Python source-code site (also golden-willow particle sim reel)",
+   "category": "Media & creative",
+   "source": "@leo.code.art links extraction",
+   "date": "2026-12-24",
+   "score": null,
+   "tags": [
+    "ascii-art",
+    "python"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "marceloprates/prettymaps",
+   "url": "https://github.com/marceloprates/prettymaps",
+   "desc": "\"Draw pretty maps from OpenStreetMap data!\" \u2014 the original minimal Python library (osmnx + matplotlib + shapely + vsketch). pip install prettymaps,\u2026",
+   "category": "Media & creative",
+   "source": "playbook github-repos \u2014 Nov 20 \u2014 @geospatial.bff \"Making Pretty Maps in Python\" (GeoSpatial AI)",
+   "date": "2026-11-20",
+   "score": 5.5,
+   "tags": [
+    "github",
+    "github-repo",
+    "maps",
+    "python",
+    "scored"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "martinczachor.com",
+   "url": "http://martinczachor.com",
+   "desc": "Photography to 3D point clouds; own Python depth-map tool + Astra 6.3 in Blender, no public repo",
+   "category": "Media & creative",
+   "source": "@martinczachor links extraction",
+   "date": "2026-12-24",
+   "score": null,
+   "tags": [
+    "point-cloud",
+    "photography"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Martini",
+   "url": "https://www.martini.film",
+   "desc": "Film production",
+   "category": "Media & creative",
+   "source": "@taayjus 30 tools reel",
+   "date": "2026-12-27",
+   "score": null,
+   "tags": [
+    "launch",
+    "film",
+    "url-unverified"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "MiDaS",
+   "url": null,
+   "desc": "Monocular depth estimation alternative for point-cloud art DIY recipe",
+   "category": "Media & creative",
+   "source": "Point-cloud art DIY recipe (@martinczachor)",
+   "date": "2026-12-24",
+   "score": null,
+   "tags": [
+    "point-cloud",
+    "url-unverified"
+   ],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "mromidev/claude-animated-shorts",
+   "url": "https://github.com/mromidev/claude-animated-shorts",
+   "desc": "Animated shorts generation repo (delivered list entry; owner disputed in memory)",
+   "category": "Media & creative",
+   "source": "@charlieautomates 10 fastest-growing Claude repos",
+   "date": "2026-11-25",
+   "score": null,
+   "tags": [
+    "github-repo"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "OpenCut-app/OpenCut",
+   "url": "https://github.com/OpenCut-app/OpenCut",
+   "desc": "The open-source CapCut alternative \u2014 videos stay on your machine.",
+   "category": "Media & creative",
+   "source": "playbook github-repos \u2014 Sep 25 \u2014 @qendresahhoti \"5 infrastructure repos\" (Qendresa Hoti)",
+   "date": "2026-09-25",
+   "score": 6.0,
+   "tags": [
+    "github",
+    "github-repo",
+    "scored",
+    "video"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "OpenWhispr/openwhispr",
+   "url": "https://github.com/OpenWhispr/openwhispr",
+   "desc": "Local dictation/voice repo from techwith.ram set",
+   "category": "Media & creative",
+   "source": "@techwith.ram 8 open-source repos",
+   "date": "2026-10-18",
+   "score": 6.5,
+   "tags": [
+    "github-repo"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "sapozhkov/ascii-lab-public",
+   "url": "https://github.com/sapozhkov/ascii-lab-public",
+   "desc": "ASCII art lab repo with ASCII Clownfish demo",
+   "category": "Media & creative",
+   "source": "@ascii.lab reel",
+   "date": "2026-11-25",
+   "score": null,
+   "tags": [
+    "ascii",
+    "creative-coding",
+    "github-repo"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Sinking into dither (@ya_demidov)",
+   "url": null,
+   "desc": "Surface-stable fractal dithering WebGL/GLSL shader; rebuilt as sinking-into-dither Space",
+   "category": "Media & creative",
+   "source": "@ya_demidov 'Sinking into dither' reel",
+   "date": "2026-12-19",
+   "score": null,
+   "tags": [
+    "webgl",
+    "dither",
+    "shader"
+   ],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "Whisper",
+   "url": null,
+   "desc": "Local speech-to-text hearing layer in @casey.aicreates AI desk robot ($0 local)",
+   "category": "Media & creative",
+   "source": "@casey.aicreates AI desk robot cost reel",
+   "date": "2026-12-02",
+   "score": null,
+   "tags": [
+    "speech-to-text",
+    "local"
+   ],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "all-MiniLM-L6-v2",
+   "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2",
+   "desc": "Small 384-dim embedding model (~90MB) for local retrieval.",
+   "category": "Models & routing",
+   "source": "deep-dives/hybrid-search-retrieval",
+   "date": null,
+   "score": null,
+   "tags": [
+    "embeddings",
+    "local",
+    "rag",
+    "retrieval"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "AWS Strands Decider",
+   "url": null,
+   "desc": "AWS decision model (2B, Apache 2.0) in Jev alternatives set",
+   "category": "Models & routing",
+   "source": "Decision-model clone-wars / Jev alternatives",
+   "date": "2026-10-15",
+   "score": null,
+   "tags": [
+    "decision-model",
+    "jev-alternative"
+   ],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "BAAI/bge-reranker-base",
+   "url": "https://huggingface.co/BAAI/bge-reranker-base",
+   "desc": "Cross-encoder reranker for hybrid search relevance scoring.",
+   "category": "Models & routing",
+   "source": "deep-dives/hybrid-search-retrieval",
+   "date": null,
+   "score": null,
+   "tags": [
+    "rag",
+    "reranker",
+    "retrieval"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "BerriAI/litellm",
+   "url": "https://github.com/BerriAI/litellm",
+   "desc": "LLM router/gateway; default pick in tokenomics OSS toolstack research",
+   "category": "Models & routing",
+   "source": "Tokenomics tools research",
+   "date": "2026-10-04",
+   "score": null,
+   "tags": [
+    "router",
+    "gateway",
+    "github-repo"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Bifrost",
+   "url": null,
+   "desc": "Go LLM gateway/router with <100\u00b5s overhead claim",
+   "category": "Models & routing",
+   "source": "Tokenomics deep dive / OSS tools research",
+   "date": "2026-10-04",
+   "score": null,
+   "tags": [
+    "tokenomics"
+   ],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "chrishan17/claude-jev-mod",
+   "url": "https://github.com/chrishan17/claude-jev-mod",
+   "desc": "$.jev helper mod for Claude Code.",
+   "category": "Models & routing",
+   "source": "deep-dives/jev-model-router",
+   "date": null,
+   "score": null,
+   "tags": [
+    "jev",
+    "claude-code"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "Clef",
+   "url": null,
+   "desc": "Cloudflare Apache-2.0 open-weights decision model, reads images, $0.24/M",
+   "category": "Models & routing",
+   "source": "Decision-model clone-wars / Jev alternatives",
+   "date": "2026-10-15",
+   "score": null,
+   "tags": [
+    "decision-model",
+    "jev-alternative"
+   ],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "Clef-flash",
+   "url": null,
+   "desc": "Smaller Cloudflare decision model, Apache-2.0, $0.09/M",
+   "category": "Models & routing",
+   "source": "Decision-model clone-wars / Jev alternatives",
+   "date": "2026-10-15",
+   "score": null,
+   "tags": [
+    "decision-model",
+    "jev-alternative"
+   ],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "CLM-8B (Contrastive-LM/CLM)",
+   "url": "https://github.com/Contrastive-LM/CLM",
+   "desc": "CLM-8B open-weights System One decision model, TypeSafe-compatible API, pip install contrastive-lm; Apache 2.0",
+   "category": "Models & routing",
+   "source": "Proactivity delivery Oct 15",
+   "date": "2026-10-15",
+   "score": null,
+   "tags": [
+    "decision-model",
+    "open-weights",
+    "github-repo"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Cohere North 2",
+   "url": null,
+   "desc": "Token-spend-as-IT-governance pattern: quotas/spend caps/alerts, cross-session memory, air-gapped option",
+   "category": "Models & routing",
+   "source": "Proactivity + Matt approval into playbook",
+   "date": "2026-10-09",
+   "score": null,
+   "tags": [
+    "governance",
+    "enterprise"
+   ],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "Copilot Fusion",
+   "url": null,
+   "desc": "Copilot model-picker router: Single/Cascade/Critique strategies per prompt",
+   "category": "Models & routing",
+   "source": "GitHub Universe heads-up",
+   "date": "2026-10-28",
+   "score": null,
+   "tags": [
+    "routing"
+   ],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "Databricks ai_decide",
+   "url": null,
+   "desc": "Databricks decision-model entry in Jev clone-wars set",
+   "category": "Models & routing",
+   "source": "Decision-model clone-wars / Jev alternatives",
+   "date": "2026-10-15",
+   "score": null,
+   "tags": [
+    "decision-model",
+    "jev-alternative"
+   ],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "diegosouzapw/OmniRoute",
+   "url": "https://github.com/diegosouzapw/OmniRoute",
+   "desc": "Free MIT model gateway: one endpoint, 359 providers / 150+ free / 1200+ models; highest score on page",
+   "category": "Models & routing",
+   "source": "playbook github-repos \u2014 Sep 25 \u2014 @entrenology \"5 open-source AI projects exploding\" (Entrenology)",
+   "date": "2026-09-25",
+   "score": 9.5,
+   "tags": [
+    "gateway",
+    "github",
+    "github-repo",
+    "routing",
+    "scored"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "etsabary/jev-deterministic-benchmark",
+   "url": "https://github.com/etsabary/jev-deterministic-benchmark",
+   "desc": "Named Jev benchmark repo in Oct 15 memory; details not recorded",
+   "category": "Models & routing",
+   "source": "Memory mention",
+   "date": "2026-10-15",
+   "score": null,
+   "tags": [
+    "jev",
+    "benchmark",
+    "github-repo"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Gemma 4 E4B",
+   "url": null,
+   "desc": "SLM Gauntlet #1 at 87.9% on subagent tasks",
+   "category": "Models & routing",
+   "source": "@tysn.dev SLM Gauntlet",
+   "date": "2026-10-09",
+   "score": null,
+   "tags": [
+    "slm",
+    "local-first"
+   ],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "Groq gpt-oss-120b",
+   "url": null,
+   "desc": "Model used in local MCP-gateway rebuild demo via Groq",
+   "category": "Models & routing",
+   "source": "@datasciencebrain MCP gateway carousel",
+   "date": "2026-11-12",
+   "score": null,
+   "tags": [
+    "model"
+   ],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "HarnessRouter/SystemOneHarness",
+   "url": "https://github.com/HarnessRouter/SystemOneHarness",
+   "desc": "The System One harness for System One models \u2014 run Jev and other decision models locally or via HarnessRouter.ai.",
+   "category": "Models & routing",
+   "source": "playbook github-repos \u2014 Sep 22 \u2014 @githubsignals \"System One Harness: AI That Never Lies\" (Github Signals)",
+   "date": "2026-09-22",
+   "score": 8.0,
+   "tags": [
+    "github",
+    "jev",
+    "scored"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "HydraFusion",
+   "url": null,
+   "desc": "GitHub on-device/cloud routing preview for Copilot surfaces",
+   "category": "Models & routing",
+   "source": "Copilot heads-up Oct 14",
+   "date": "2026-10-14",
+   "score": null,
+   "tags": [
+    "routing",
+    "local-first"
+   ],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "Jev (TypeSafe)",
+   "url": "https://docs.typesafe.ai/models",
+   "desc": "System One decision model: Noul/Choice/Score typed decisions with calibrated confidence, $0.042/M input",
+   "category": "Models & routing",
+   "source": "Jev talk / playbook section 02",
+   "date": "2026-10-09",
+   "score": null,
+   "tags": [
+    "jev",
+    "decision-model"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "JEV-27B",
+   "url": "https://huggingface.co/autotrust/JEV-27B",
+   "desc": "AutoTrust open decision model: frozen Qwen3.8-27B + 109M decision block, distilled from Jev 1.13 outputs (ToS gray area)",
+   "category": "Models & routing",
+   "source": "Proactivity correction Oct 15",
+   "date": "2026-10-15",
+   "score": null,
+   "tags": [
+    "decision-model",
+    "open-weights"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "JEV-27B-VL",
+   "url": null,
+   "desc": "Vision variant of JEV-27B",
+   "category": "Models & routing",
+   "source": "Decision-model clone-wars / Jev alternatives",
+   "date": "2026-10-15",
+   "score": null,
+   "tags": [
+    "decision-model",
+    "jev-alternative"
+   ],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "JEV-9B",
+   "url": null,
+   "desc": "Smaller sibling of JEV-27B",
+   "category": "Models & routing",
+   "source": "Decision-model clone-wars / Jev alternatives",
+   "date": "2026-10-15",
+   "score": null,
+   "tags": [
+    "decision-model",
+    "jev-alternative"
+   ],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "Kev",
+   "url": "https://github.com/jaredpalmer/kev",
+   "desc": "Earlier Jev alternative named in Oct 15 correction; details not recorded",
+   "category": "Models & routing",
+   "source": "Decision-model clone-wars / Jev alternatives",
+   "date": "2026-10-15",
+   "score": null,
+   "tags": [
+    "decision-model",
+    "jev-alternative"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Kimi K3.1 Pro",
+   "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
+   "desc": "2.8T/104B-active MoE, 1M context, MIT-style license; datacenter-class",
+   "category": "Models & routing",
+   "source": "Week-ahead delivery Oct 25; weights verified Nov 5",
+   "date": "2026-10-25",
+   "score": null,
+   "tags": [
+    "moe",
+    "open-weights"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Laya",
+   "url": "https://github.com/NandhaKishorM/laya",
+   "desc": "Jev alternative from @techwith.ram Laya vs Jev carousel",
+   "category": "Models & routing",
+   "source": "Decision-model clone-wars / Jev alternatives",
+   "date": "2026-10-15",
+   "score": null,
+   "tags": [
+    "decision-model",
+    "jev-alternative"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Liquid AI LFM2.5-2.6B",
+   "url": null,
+   "desc": "Small model trained inside multiple coding harnesses in HF guide",
+   "category": "Models & routing",
+   "source": "HF multi-harness RL guide",
+   "date": "2026-10-12",
+   "score": null,
+   "tags": [
+    "rl"
+   ],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "Microsoft Decision-1",
+   "url": null,
+   "desc": "Decision model in Microsoft Foundry/OpenRouter at Jev's $0.042/M price",
+   "category": "Models & routing",
+   "source": "Decision-model clone-wars / Jev alternatives",
+   "date": "2026-10-15",
+   "score": null,
+   "tags": [
+    "decision-model",
+    "jev-alternative"
+   ],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "MiniCPM-V 5 2B",
+   "url": null,
+   "desc": "SLM Gauntlet #2 at 87.7%, double speed \u2014 daily-driver pick",
+   "category": "Models & routing",
+   "source": "@tysn.dev SLM Gauntlet",
+   "date": "2026-10-09",
+   "score": null,
+   "tags": [
+    "slm",
+    "local-first"
+   ],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "Mistral Large 4 (Le Chonk)",
+   "url": null,
+   "desc": "1.05T total / ~49B active MoE; open weights released Oct 29 under modified-MIT ecosystem license; datacenter-class",
+   "category": "Models & routing",
+   "source": "Proactivity + Matt approval into playbook",
+   "date": "2026-10-09",
+   "score": null,
+   "tags": [
+    "moe",
+    "open-weights"
+   ],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "Niko1221/Strata",
+   "url": "https://github.com/Niko1221/Strata",
+   "desc": "One-click install of large AI models (Qwen, Hunyuan) onto your own computer",
+   "category": "Models & routing",
+   "source": "@artofthepossible.ai 7 fastest-growing AI tools reel (Dec 17)",
+   "date": "2026-12-19",
+   "score": null,
+   "tags": [
+    "local-models",
+    "github"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Ollama",
+   "url": "https://github.com/ollama/ollama",
+   "desc": "Local model runner in local-first CLI stack; Copilot CLI discovers its models",
+   "category": "Models & routing",
+   "source": "Tokenomics deep dive / OSS tools research",
+   "date": "2026-10-04",
+   "score": null,
+   "tags": [
+    "tokenomics"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Open-Jev-9B",
+   "url": null,
+   "desc": "Open Jev alternative named in Oct 15 correction",
+   "category": "Models & routing",
+   "source": "Decision-model clone-wars / Jev alternatives",
+   "date": "2026-10-15",
+   "score": null,
+   "tags": [
+    "decision-model",
+    "jev-alternative"
+   ],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "OpenAI Decisions API",
+   "url": null,
+   "desc": "OpenAI decision API, $0.10/M input, image inputs; limited preview Oct 13",
+   "category": "Models & routing",
+   "source": "Decision-model clone-wars / Jev alternatives",
+   "date": "2026-10-15",
+   "score": null,
+   "tags": [
+    "decision-model",
+    "jev-alternative"
+   ],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "OpenRouter",
+   "url": null,
+   "desc": "SaaS model router, ~5.5% markup",
+   "category": "Models & routing",
+   "source": "Tokenomics deep dive / OSS tools research",
+   "date": "2026-10-04",
+   "score": null,
+   "tags": [
+    "tokenomics"
+   ],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "Portkey Gateway",
+   "url": null,
+   "desc": "LLM gateway/router, Apache 2.0 (acquired by Palo Alto Networks May 2026)",
+   "category": "Models & routing",
+   "source": "Tokenomics deep dive / OSS tools research",
+   "date": "2026-10-04",
+   "score": null,
+   "tags": [
+    "tokenomics"
+   ],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "razorback16/openjev",
+   "url": "https://github.com/razorback16/openjev",
+   "desc": "An open, Jev-compatible System One decision server (built on DiffusionGemma) \u2014 the open-source answer to this morning's Jev note: typed yes/no/choice/score decisions\u2026",
+   "category": "Models & routing",
+   "source": "playbook github-repos \u2014 Sep 29 \u2014 @okaashish \"8 Free GitHub Repos Going Viral\" (Aashish Pahwa)",
+   "date": "2026-09-29",
+   "score": 8.5,
+   "tags": [
+    "decision-model",
+    "github",
+    "github-repo",
+    "jev",
+    "scored"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "Reflection Beam 1.0",
+   "url": "https://huggingface.co/reflection/Beam-1.0-501B-A23B",
+   "desc": "501B/~23B-active MoE open weights, Apache 2.0, 1M context; datacenter-class",
+   "category": "Models & routing",
+   "source": "Proactive flag Oct 17",
+   "date": "2026-10-17",
+   "score": null,
+   "tags": [
+    "open-weights",
+    "moe"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Requesty",
+   "url": null,
+   "desc": "Routing playbook source: 70/20/10 split cutting $15 to $2.10/M tokens",
+   "category": "Models & routing",
+   "source": "Tokenomics deep dive / OSS tools research",
+   "date": "2026-10-04",
+   "score": null,
+   "tags": [
+    "tokenomics"
+   ],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "RouterPlus",
+   "url": "https://app.routerplus.com/docs/pricing",
+   "desc": "Model cost routing/optimization",
+   "category": "Models & routing",
+   "source": "@taayjus 30 tools reel",
+   "date": "2026-12-27",
+   "score": null,
+   "tags": [
+    "run-agents",
+    "cost",
+    "url-unverified"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "satviksinha/jev-model-router",
+   "url": "https://github.com/satviksinha/jev-model-router",
+   "desc": "Jev model router for Claude Code: cheap decisions, frontier generation.",
+   "category": "Models & routing",
+   "source": "deep-dives/jev-model-router",
+   "date": null,
+   "score": null,
+   "tags": [
+    "jev",
+    "routing"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "ScaleDown CDMs",
+   "url": null,
+   "desc": "Classify/Extract/Summarize decision models, $0.05/M input, launched Oct 13",
+   "category": "Models & routing",
+   "source": "Decision-model clone-wars / Jev alternatives",
+   "date": "2026-10-15",
+   "score": null,
+   "tags": [
+    "decision-model",
+    "jev-alternative"
+   ],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "Stacklet Token Custodian",
+   "url": null,
+   "desc": "Policy-driven token governance lever in tokenomics playbook",
+   "category": "Models & routing",
+   "source": "Tokenomics playbook Lever 6",
+   "date": "2026-10-08",
+   "score": null,
+   "tags": [
+    "governance"
+   ],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "TRL",
+   "url": "https://github.com/huggingface/trl",
+   "desc": "Training library; Async GRPO used in multi-harness RL guide",
+   "category": "Models & routing",
+   "source": "HF multi-harness RL guide",
+   "date": "2026-10-12",
+   "score": null,
+   "tags": [
+    "rl"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "trycua/cua (CUA-S1)",
+   "url": "https://github.com/trycua/cua",
+   "desc": "CUA-S1 tiny (2.8MB) System One decision model \u2014 decisions at the edge.",
+   "category": "Models & routing",
+   "source": "playbook 02-jev-context-economics",
+   "date": null,
+   "score": null,
+   "tags": [
+    "decision-model",
+    "edge"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "TypeSafe AI docs (Jev)",
+   "url": "https://docs.typesafe.ai",
+   "desc": "API docs for Jev / System One decision models.",
+   "category": "Models & routing",
+   "source": "deep-dives/jev-thesis",
+   "date": null,
+   "score": null,
+   "tags": [
+    "jev",
+    "decision-model"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "TysAIs/slm-gauntlet",
+   "url": "https://github.com/TysAIs/slm-gauntlet",
+   "desc": "SLM benchmark repo: 13 sub-12B models, 71 subagent tasks / 7 suites, deterministic scoring",
+   "category": "Models & routing",
+   "source": "playbook 02 (@tysn.dev)",
+   "date": "2026-10-09",
+   "score": null,
+   "tags": [
+    "benchmark",
+    "github-repo",
+    "local-first",
+    "slm"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "unslothai/unsloth",
+   "url": "https://github.com/unslothai/unsloth",
+   "desc": "Shrinks AI models to run/train locally without expensive hardware",
+   "category": "Models & routing",
+   "source": "@artofthepossible.ai 7 fastest-growing AI tools reel (Dec 17)",
+   "date": "2026-12-19",
+   "score": null,
+   "tags": [
+    "local-models",
+    "fine-tuning",
+    "github"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "yetone/magpie",
+   "url": "https://github.com/yetone/magpie",
+   "desc": "Every agent's model in one place \u2014 a local gateway (127.0.0.1:3425) speaking OpenAI Chat/Responses, Anthropic Messages, and Gemini, translating between them with\u2026",
+   "category": "Models & routing",
+   "source": "playbook github-repos \u2014 Oct 9 \u2014 @replace.so \"9 repos worth trying\" (Replace.so)",
+   "date": "2026-10-09",
+   "score": 8.5,
+   "tags": [
+    "agent",
+    "gateway",
+    "github",
+    "github-repo",
+    "local-first",
+    "routing",
+    "scored"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "addyosmani/agent-skills",
+   "url": "https://github.com/addyosmani/agent-skills",
+   "desc": "Production-grade engineering skills for AI coding agents: 25 skills + slash commands, 70+ agents; MIT",
+   "category": "Skills & prompts",
+   "source": "@nateherkai reel repo identification",
+   "date": "2026-10-18",
+   "score": 9.0,
+   "tags": [
+    "skills",
+    "github-repo"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "anthropics/skills",
+   "url": "https://github.com/anthropics/skills",
+   "desc": "Word/PDF/slides document skills",
+   "category": "Skills & prompts",
+   "source": "Nate Herk (@nateherkai) 5 Claude Code skills worth installing",
+   "date": "2026-12-25",
+   "score": null,
+   "tags": [
+    "skill",
+    "github"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "anthropics/skills \u2014 claude-api",
+   "url": "https://github.com/anthropics/skills/tree/main/skills/claude-api",
+   "desc": "Anthropic's claude-api skill (cost/performance guidance for Claude Platform).",
+   "category": "Skills & prompts",
+   "source": "deep-dives/claude-cost-optimization",
+   "date": null,
+   "score": null,
+   "tags": [
+    "anthropic",
+    "skills"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "anti-slop",
+   "url": null,
+   "desc": "Guardrail repo from @sebastianhardy_ set; owner/function not recorded",
+   "category": "Skills & prompts",
+   "source": "@sebastianhardy_ 5 guardrail repos",
+   "date": "2026-10-06",
+   "score": 7.0,
+   "tags": [
+    "guardrails"
+   ],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "blisse-code/presentation-design-skill",
+   "url": "https://github.com/blisse-code/presentation-design-skill",
+   "desc": "Claude anti-slop tool repo from @okaashish carousel (7 tool slides, title claimed 8)",
+   "category": "Skills & prompts",
+   "source": "@okaashish '8 Underrated Claude Tools To Stop Producing AI Slop' carousel",
+   "date": "2026-12-04",
+   "score": null,
+   "tags": [
+    "claude",
+    "anti-slop",
+    "github"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Chisle",
+   "url": "https://github.com/JayPokale/Chisle",
+   "desc": "Token-bill cutter guardrail repo; owner not recorded",
+   "category": "Skills & prompts",
+   "source": "@sebastianhardy_ 5 guardrail repos",
+   "date": "2026-10-06",
+   "score": 8.5,
+   "tags": [
+    "guardrails"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Claude Platform docs",
+   "url": "https://platform.claude.com",
+   "desc": "Anthropic platform/prompting docs (incl. Fable prompting guidance) \u2014 refresh output-style guidance per model.",
+   "category": "Skills & prompts",
+   "source": "playbook 01-claude-code-agents",
+   "date": null,
+   "score": null,
+   "tags": [
+    "anthropic",
+    "prompting"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "cloudflare/security-audit-skill",
+   "url": "https://github.com/cloudflare/security-audit-skill",
+   "desc": "Security-audit skill named in @lasthumannode roundup; later #1 in Nov 25 ranked repo list",
+   "category": "Skills & prompts",
+   "source": "@lasthumannode roundup; Nov 25 ranked list",
+   "date": "2026-10-03",
+   "score": null,
+   "tags": [
+    "security",
+    "skill",
+    "github-repo"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "cursor/plugins (pstack)",
+   "url": "https://github.com/cursor/plugins",
+   "desc": "pstack incl. /create-verification-skill: feature map + runtime verification skills for agents",
+   "category": "Skills & prompts",
+   "source": "Lauren Tan clip via @itisjiwan",
+   "date": "2026-12-25",
+   "score": null,
+   "tags": [
+    "github",
+    "skill",
+    "skills",
+    "verification"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "danielmiessler/fabric",
+   "url": "https://github.com/danielmiessler/fabric",
+   "desc": "200+ crowdsourced, tested prompt patterns (summarize, extract wisdom, rate content, write\u2026) as a Go CLI \u2014 pipe stdin through a pattern, or copy patterns into\u2026",
+   "category": "Skills & prompts",
+   "source": "playbook github-repos \u2014 Oct 11 \u2014 @seymourofdevin reel: free GitHub tools that replace paid AI subscriptions",
+   "date": "2026-10-11",
+   "score": 7.5,
+   "tags": [
+    "github",
+    "github-repo",
+    "prompts",
+    "scored"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "davila7/claude-code-templates",
+   "url": "https://github.com/davila7/claude-code-templates",
+   "desc": "Claude Code templates/mods collection incl. the jev-model-router mod.",
+   "category": "Skills & prompts",
+   "source": "deep-dives/jev-model-router",
+   "date": null,
+   "score": null,
+   "tags": [
+    "templates",
+    "claude-code"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "GEPA",
+   "url": "https://github.com/gepa-ai/gepa",
+   "desc": "Reflection-based prompt/program optimizer (Genetic-Pareto); beat RL in AI Engineer talk distillation",
+   "category": "Skills & prompts",
+   "source": "Lakshya Agrawal, AI Engineer talk",
+   "date": "2026-10-04",
+   "score": null,
+   "tags": [
+    "optimization",
+    "reflection"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "google-labs-code/stitch-skills",
+   "url": "https://github.com/google-labs-code/stitch-skills",
+   "desc": "Fastest-growing GitHub repo from the reel; no description recorded in sources",
+   "category": "Skills & prompts",
+   "source": "@artofthepossible.ai 6 fastest-growing GitHub repos reel (Nov 29)",
+   "date": "2026-11-30",
+   "score": null,
+   "tags": [
+    "github",
+    "github-repo",
+    "skill"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "humanlayer/skills (show-me)",
+   "url": "https://github.com/humanlayer/skills",
+   "desc": "Skills collection including /show-me, which makes PR descriptions / explanations visual and readable.",
+   "category": "Skills & prompts",
+   "source": "playbook 01 + deep-dives/show-me-skill",
+   "date": null,
+   "score": null,
+   "tags": [
+    "skills",
+    "pr"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "ilien-dev/quiron",
+   "url": "https://github.com/ilien-dev/quiron",
+   "desc": "Claude anti-slop tool repo from @okaashish carousel (7 tool slides, title claimed 8)",
+   "category": "Skills & prompts",
+   "source": "@okaashish '8 Underrated Claude Tools To Stop Producing AI Slop' carousel",
+   "date": "2026-12-04",
+   "score": null,
+   "tags": [
+    "claude",
+    "anti-slop",
+    "github"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "jev-skill-pack",
+   "url": null,
+   "desc": "Skill pack teaching a coding agent to build its own Jev decision layer (SKILL.md, docs, setup/eval/optimize loop)",
+   "category": "Skills & prompts",
+   "source": "@agentic.james reel",
+   "date": "2026-10-09",
+   "score": null,
+   "tags": [
+    "jev",
+    "skill"
+   ],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "jhuse25/anti-slop-design-skills",
+   "url": "https://github.com/jhuse25/anti-slop-design-skills",
+   "desc": "Claude anti-slop tool repo from @okaashish carousel (7 tool slides, title claimed 8)",
+   "category": "Skills & prompts",
+   "source": "@okaashish '8 Underrated Claude Tools To Stop Producing AI Slop' carousel",
+   "date": "2026-12-04",
+   "score": null,
+   "tags": [
+    "claude",
+    "anti-slop",
+    "github"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "mattpocock/skills",
+   "url": "https://github.com/mattpocock/skills",
+   "desc": "Portable engineering skills for AI coding agents, straight from Matt Pocock's own .agents directory \u2014 \"Skills for Real Engineers.\"",
+   "category": "Skills & prompts",
+   "source": "playbook github-repos \u2014 Sep 25 \u2014 @entrenology \"5 open-source AI projects exploding\" (Entrenology)",
+   "date": "2026-09-25",
+   "score": 8.5,
+   "tags": [
+    "agent",
+    "github",
+    "github-repo",
+    "scored",
+    "skill",
+    "skills"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "microsoft/SkillOpt",
+   "url": "https://github.com/microsoft/SkillOpt",
+   "desc": "Microsoft's text-space optimizer for agent skills: it reviews your past Claude Code sessions, finds recurring tasks and repeated corrections, and proposes edits to\u2026",
+   "category": "Skills & prompts",
+   "source": "playbook github-repos \u2014 Oct 2 \u2014 @liamjohnston.ai \"SkillOpt-Sleep\" (Liam Johnston)",
+   "date": "2026-10-02",
+   "score": 8.0,
+   "tags": [
+    "agent",
+    "github",
+    "github-repo",
+    "optimization",
+    "scored",
+    "skill",
+    "skills"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "mvanhorn/last30days-skill",
+   "url": "https://github.com/mvanhorn/last30days-skill",
+   "desc": "Research skill for Claude Code (also in Nate Herk's 5 skills list)",
+   "category": "Skills & prompts",
+   "source": "@artofthepossible.ai 6 fastest-growing GitHub repos reel (Nov 29)",
+   "date": "2026-11-30",
+   "score": null,
+   "tags": [
+    "claude-code",
+    "github-repo",
+    "research",
+    "skill"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Neeeophytee/agent-stylebooks",
+   "url": "https://github.com/Neeeophytee/agent-stylebooks",
+   "desc": "11 installable editorial systems for AI agents based on public style guides (CDC, UK government, etc.)",
+   "category": "Skills & prompts",
+   "source": "Repo identification ask",
+   "date": "2026-12-11",
+   "score": null,
+   "tags": [
+    "style-guide",
+    "writing",
+    "github"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "obra/superpowers",
+   "url": "https://github.com/obra/superpowers",
+   "desc": "Execution-discipline skill library for coding agents (one of three recommended Claude Code skills).",
+   "category": "Skills & prompts",
+   "source": "playbook 01-claude-code-agents",
+   "date": "2026-10-03",
+   "score": null,
+   "tags": [
+    "claude-code",
+    "github-repo",
+    "skills"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "Reticle",
+   "url": "https://github.com/reticlehq/reticle",
+   "desc": "Guardrail repo; license unasserted, flagged for enterprise check; owner not recorded",
+   "category": "Skills & prompts",
+   "source": "@sebastianhardy_ 5 guardrail repos",
+   "date": "2026-10-06",
+   "score": 7.0,
+   "tags": [
+    "guardrails"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "ShowMe skill",
+   "url": null,
+   "desc": "Skill for asking agents for mockups/tables/charts instead of walls of text (claimed 40,000 installs, unverified)",
+   "category": "Skills & prompts",
+   "source": "@andros.in.tech / Dexter Horthy '12-Factor Factories' reel",
+   "date": "2026-12-09",
+   "score": null,
+   "tags": [
+    "skill",
+    "visualization",
+    "url-unverified"
+   ],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "slash1s autoresearch graph prompt",
+   "url": null,
+   "desc": "Graph-prompt version of Karpathy autoresearch: small checkable nodes, evidence gates (extracted to your_files/karpathy-autoresearch-graph-prompt.md)",
+   "category": "Skills & prompts",
+   "source": "slash1s lab-note image extraction",
+   "date": "2026-12-09",
+   "score": null,
+   "tags": [
+    "prompt",
+    "graph",
+    "autoresearch"
+   ],
+   "in_repo": false,
+   "verified": false
+  },
+  {
+   "name": "stephenturner/skill-deslop",
+   "url": "https://github.com/stephenturner/skill-deslop",
+   "desc": "Claude anti-slop tool repo from @okaashish carousel (7 tool slides, title claimed 8) \u2014 De-Slop owner match unconfirmed",
+   "category": "Skills & prompts",
+   "source": "@okaashish '8 Underrated Claude Tools To Stop Producing AI Slop' carousel",
+   "date": "2026-12-04",
+   "score": null,
+   "tags": [
+    "claude",
+    "anti-slop",
+    "github",
+    "owner-unconfirmed"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "tlarcombe/check_citations",
+   "url": "https://github.com/tlarcombe/check_citations",
+   "desc": "Claude anti-slop tool repo from @okaashish carousel (7 tool slides, title claimed 8)",
+   "category": "Skills & prompts",
+   "source": "@okaashish '8 Underrated Claude Tools To Stop Producing AI Slop' carousel",
+   "date": "2026-12-04",
+   "score": null,
+   "tags": [
+    "claude",
+    "anti-slop",
+    "github"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "TravinDSO/myvoice-skill",
+   "url": "https://github.com/TravinDSO/myvoice-skill",
+   "desc": "Claude anti-slop tool repo from @okaashish carousel (7 tool slides, title claimed 8)",
+   "category": "Skills & prompts",
+   "source": "@okaashish '8 Underrated Claude Tools To Stop Producing AI Slop' carousel",
+   "date": "2026-12-04",
+   "score": null,
+   "tags": [
+    "claude",
+    "anti-slop",
+    "github"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "ui-skills",
+   "url": "https://github.com/ibelick/ui-skills",
+   "desc": "Guardrail repo from @sebastianhardy_ set; owner/function not recorded",
+   "category": "Skills & prompts",
+   "source": "@sebastianhardy_ 5 guardrail repos",
+   "date": "2026-10-06",
+   "score": 7.5,
+   "tags": [
+    "guardrails"
+   ],
+   "in_repo": false,
+   "verified": true
+  },
+  {
+   "name": "Waza (Microsoft)",
+   "url": "https://microsoft.github.io/waza/",
+   "desc": "Skill evaluation tooling from Microsoft (link collection in 08).",
+   "category": "Skills & prompts",
+   "source": "playbook 08-tools-apis",
+   "date": null,
+   "score": null,
+   "tags": [
+    "evals",
+    "skills"
+   ],
+   "in_repo": true,
+   "verified": true
+  },
+  {
+   "name": "yetone/kill-ai-slop",
+   "url": "https://github.com/yetone/kill-ai-slop",
+   "desc": "Claude anti-slop tool repo from @okaashish carousel (7 tool slides, title claimed 8)",
+   "category": "Skills & prompts",
+   "source": "@okaashish '8 Underrated Claude Tools To Stop Producing AI Slop' carousel",
+   "date": "2026-12-04",
+   "score": null,
+   "tags": [
+    "claude",
+    "anti-slop",
+    "github"
+   ],
+   "in_repo": false,
+   "verified": true
+  }
+ ]
+}

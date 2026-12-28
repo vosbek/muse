@@ -1,6 +1,6 @@
 
 (function(){
-var box=document.getElementById("q"),res=document.getElementById("results");
+var box=document.getElementById("q"),res=document.getElementById("results");document.addEventListener("keydown",function(e){if(e.key==="/"&&box&&document.activeElement!==box&&!/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)){e.preventDefault();box.focus();}});
 if(!box||!res)return;
 var IDX=null;
 box.addEventListener("input",function(){

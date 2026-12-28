@@ -27,84 +27,113 @@ SECTIONS = [
 
 CSS = """
 *{box-sizing:border-box;margin:0;padding:0}
-:root{--bg:#141414;--panel:#1c1c1c;--line:#2e2e2e;--txt:#e8e8e8;--mut:#a8a8a8;--dim:#8f8f8f;--grn:#2e9e77;--amb:#d49036}
-body{background:var(--bg);color:var(--txt);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;line-height:1.65}
+:root{--bg:#faf9f6;--panel:#ffffff;--line:#e3e0d8;--txt:#1c1b18;--mut:#57544c;--dim:#6b675c;--grn:#146c4c;--amb:#9a6206;--focus:#146c4c}
+body{background:var(--bg);color:var(--txt);font-family:system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16px;line-height:1.6}
 a{color:var(--grn);text-decoration:none}a:hover{text-decoration:underline}
-.wrap{max-width:960px;margin:0 auto;padding:0 24px}
-header.top{border-bottom:1px solid var(--line);padding:18px 0;position:sticky;top:0;background:rgba(20,20,20,.96);z-index:10}
-header.top .wrap{display:flex;align-items:center;gap:26px}
-.brand{font-weight:700;font-size:20px;color:#fff;white-space:nowrap}.brand b{color:var(--grn)}
-nav.main{display:flex;gap:18px;flex-wrap:wrap;font-size:15px}
-nav.main a{color:var(--mut)}nav.main a:hover{color:#fff}
-.hero{padding:64px 0 40px;text-align:center}
-.hero h1{font-size:44px;color:#fff;letter-spacing:-.5px}.hero h1 .g{color:var(--grn)}.hero h1 .a{color:var(--amb)}
-.hero p{color:var(--mut);font-size:18px;max-width:640px;margin:16px auto 0}
-.searchbox{margin:28px auto 0;max-width:560px}
-.searchbox input{width:100%;padding:14px 18px;font-size:17px;border-radius:10px;border:1px solid var(--line);background:var(--panel);color:var(--txt)}
-#results{max-width:560px;margin:8px auto 0;text-align:left}
-#results a{display:block;padding:10px 14px;border-bottom:1px solid var(--line);color:var(--txt)}
-#results a small{color:var(--dim);display:block}
-.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:16px;margin:36px 0}
-.card{background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:20px}
-.card h3{font-size:18px;color:#fff;margin-bottom:6px}.card p{font-size:14px;color:var(--mut)}
-.card .n{font-size:13px;color:var(--amb)}
-.card h3 a{color:#fff;text-decoration:none}.card h3 a:hover{color:var(--grn)}
-.card-preview{list-style:none;margin:12px 0 0;padding:0}
-.card-preview li{font-size:13px;margin:7px 0;line-height:1.35}
-.card-preview a{color:var(--mut);text-decoration:none}.card-preview a:hover{color:var(--grn)}
-.card .more{margin:12px 0 0;font-size:13px}.card .more a{color:var(--grn);text-decoration:none}
-h2.band{font-size:20px;margin:34px 0 4px;color:#fff}h2.band small{font-size:13px;font-weight:normal}
-.latest{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:10px;margin:16px 0 6px}
-.latest-item{display:block;background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px;text-decoration:none}
-.latest-item:hover{border-color:var(--grn)}
-.latest-item b{display:block;color:#fff;font-size:14px;margin-bottom:4px;line-height:1.35}
-.latest-item span{font-size:12px;color:var(--dim)}
-.vstrip{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin:16px 0 6px}
-.strip-item{display:block;text-decoration:none}
-.strip-item img{width:100%;border-radius:8px;border:1px solid var(--line);aspect-ratio:1;object-fit:cover}
-.strip-item span{display:block;font-size:12px;color:var(--dim);margin-top:6px;line-height:1.3}
-@media(max-width:640px){.vstrip{grid-template-columns:repeat(2,1fr)}}
-h2.sec{font-size:26px;color:#fff;margin:44px 0 6px}h2.sec small{color:var(--dim);font-weight:400;font-size:16px}
-ul.idx{list-style:none;margin:12px 0 30px}
-ul.idx li{padding:9px 0;border-bottom:1px solid var(--line);font-size:16px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+header.top{border-bottom:1px solid var(--line);background:var(--bg);position:sticky;top:0;z-index:10}
+header.top .wrap{display:flex;align-items:center;gap:32px;padding-top:16px;padding-bottom:16px;flex-wrap:wrap}
+.brand{font-weight:700;font-size:17px;color:var(--txt);white-space:nowrap;letter-spacing:-.2px}.brand b{color:var(--grn)}
+nav.main{display:flex;gap:24px;flex-wrap:wrap;font-size:15px}
+nav.main a{color:var(--mut)}nav.main a:hover{color:var(--txt);text-decoration:none}
+nav.main a.primary{color:var(--txt);font-weight:600}
+.hero{padding:56px 0 8px;max-width:760px}
+.hero h1{font-size:40px;line-height:1.15;color:var(--txt);letter-spacing:-.8px;font-weight:700}
+.hero p{color:var(--mut);font-size:18px;margin-top:16px;max-width:640px}
+.searchbox{margin:32px 0 0;max-width:640px}
+.searchbox input{width:100%;padding:14px 16px;font-size:16px;border-radius:8px;border:1px solid #c9c5ba;background:#fff;color:var(--txt)}
+.searchbox input:focus{outline:2px solid var(--focus);outline-offset:1px}
+#results{max-width:640px;margin:8px 0 0;background:#fff;border:1px solid var(--line);border-radius:8px;overflow:hidden}
+#results:empty{border:none}
+#results a{display:block;padding:12px 16px;border-bottom:1px solid var(--line);color:var(--txt)}
+#results a:last-child{border-bottom:none}
+#results a:hover{background:#f3f1ea;text-decoration:none}
+#results a small{color:var(--dim);display:block;font-size:13px}
+h2.band{font-size:20px;margin:48px 0 16px;color:var(--txt)}
+h2.band small{font-size:14px;font-weight:normal}
+.dest{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:16px}
+.dest a{display:block;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:20px;color:var(--txt)}
+.dest a:hover{border-color:var(--grn);text-decoration:none}
+.dest b{display:block;font-size:16px;margin-bottom:4px}
+.dest span{font-size:14px;color:var(--mut);display:block;line-height:1.5}
+.dest .n{font-size:13px;color:var(--amb);font-weight:600;margin-bottom:8px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:20px}
+.card h3{font-size:16px;color:var(--txt);margin-bottom:4px}.card p{font-size:14px;color:var(--mut)}
+.card .n{font-size:13px;color:var(--amb);font-weight:600}
+.card h3 a{color:var(--txt)}.card h3 a:hover{color:var(--grn)}
+.card-preview{list-style:none;margin:12px 0 0;padding:0;border-top:1px solid var(--line)}
+.card-preview li{font-size:14px;padding:8px 0;border-bottom:1px solid var(--line);line-height:1.4}
+.card-preview a{color:var(--mut)}.card-preview a:hover{color:var(--grn)}
+.card .more{margin:12px 0 0;font-size:14px}
+.latest{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px}
+.latest-item{display:block;background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:16px;color:var(--txt)}
+.latest-item:hover{border-color:var(--grn);text-decoration:none}
+.latest-item b{display:block;font-size:15px;margin-bottom:4px;line-height:1.4}
+.latest-item span{font-size:13px;color:var(--dim)}
+.vstrip{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:16px}
+.strip-item{display:block;color:var(--mut)}
+.strip-item img{width:100%;border-radius:8px;border:1px solid var(--line);aspect-ratio:1;object-fit:cover;background:#fff}
+.strip-item span{display:block;font-size:13px;margin-top:8px;line-height:1.4}
+@media(max-width:640px){.vstrip{grid-template-columns:repeat(2,1fr)}.hero h1{font-size:32px}header.top .wrap{gap:16px}}
+h2.sec{font-size:24px;color:var(--txt);margin:48px 0 8px}h2.sec small{color:var(--dim);font-weight:400;font-size:16px}
+ul.idx{list-style:none;margin:0 0 16px}
+ul.idx li{padding:10px 0;border-bottom:1px solid var(--line);font-size:16px}
 ul.idx li small{color:var(--dim)}
-article.doc{padding:36px 0 60px}
-article.doc h1{font-size:34px;color:#fff;margin-bottom:6px}
-article.doc h2{font-size:25px;color:#fff;margin:34px 0 10px;padding-top:10px;border-top:1px solid var(--line)}
-article.doc h3{font-size:20px;color:#fff;margin:24px 0 8px}
-article.doc p{margin:12px 0;color:#d5d5d5}
-article.doc ul,article.doc ol{margin:10px 0 10px 26px;color:#d5d5d5}
+article.doc{padding:32px 0 64px;max-width:800px}
+article.doc h1{font-size:32px;line-height:1.2;color:var(--txt);margin-bottom:8px;letter-spacing:-.5px}
+article.doc h2{font-size:22px;color:var(--txt);margin:40px 0 12px;padding-top:16px;border-top:1px solid var(--line)}
+article.doc h3{font-size:18px;color:var(--txt);margin:24px 0 8px}
+article.doc p{margin:12px 0;color:#2e2c27}
+article.doc ul,article.doc ol{margin:12px 0 12px 24px;color:#2e2c27}
 article.doc li{margin:6px 0}
-article.doc table{border-collapse:collapse;width:100%;margin:16px 0;font-size:14px}
-article.doc table{display:block;width:max-content;min-width:100%;max-width:100%;overflow-x:auto}
-article.doc th,article.doc td{border:1px solid var(--line);padding:8px 10px;text-align:left}
-article.doc th{background:var(--panel);color:#fff}
-article.doc img{max-width:100%;border-radius:10px;margin:14px 0}
-article.doc code{background:#262626;padding:2px 7px;border-radius:6px;font-size:14px}
-article.doc pre{background:#1a1a1a;border:1px solid var(--line);border-radius:10px;padding:16px;overflow:auto;margin:14px 0}
-article.doc pre.mermaid{background:#141414;text-align:center}
+article.doc table{border-collapse:collapse;margin:16px 0;font-size:14px;display:block;width:max-content;min-width:100%;max-width:100%;overflow-x:auto;background:#fff}
+article.doc th,article.doc td{border:1px solid var(--line);padding:8px 12px;text-align:left}
+article.doc th{background:#f3f1ea;color:var(--txt)}
+article.doc img{max-width:100%;border-radius:8px;margin:16px 0;border:1px solid var(--line)}
+article.doc code{background:#efede6;padding:2px 6px;border-radius:4px;font-size:14px}
+article.doc pre{background:#1c1b18;color:#e8e6df;border-radius:8px;padding:16px;overflow:auto;margin:16px 0}
+article.doc pre.mermaid{background:#fff;border:1px solid var(--line);text-align:center;color:var(--txt)}
 article.doc pre.mermaid svg{max-width:100%;height:auto}
-.hero-visual{margin:20px 0;text-align:center}
-.hero-visual img{max-width:100%;border-radius:12px;border:1px solid var(--line)}
-.hero-visual .mermaid{display:inline-block;max-width:100%}
-details.sec{border:1px solid var(--line);border-radius:10px;margin:12px 0;background:#181818}
-details.sec summary{cursor:pointer;padding:14px 16px;font-weight:700;font-size:18px;list-style:none}
+.hero-visual{margin:24px 0}
+.hero-visual img{max-width:100%;border-radius:8px;border:1px solid var(--line)}
+details.sec{border:1px solid var(--line);border-radius:8px;margin:12px 0;background:#fff}
+details.sec summary{cursor:pointer;padding:16px;font-weight:600;font-size:17px;list-style:none}
 details.sec summary::-webkit-details-marker{display:none}
-details.sec summary::before{content:"▸ ";color:var(--amb)}
-details.sec[open] summary::before{content:"▾ "}
-details.sec .sec-body{padding:0 16px 14px}
-.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:22px;margin-top:18px}
+details.sec summary::before{content:"▸  ";color:var(--amb)}
+details.sec[open] summary::before{content:"▾  "}
+details.sec .sec-body{padding:0 16px 16px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:24px;margin-top:16px}
 .gallery figure{margin:0}
-.gallery img{width:100%;border-radius:12px;border:1px solid var(--line)}
-.gallery figcaption{padding:10px 4px;color:var(--mut)}
+.gallery img{width:100%;border-radius:8px;border:1px solid var(--line);background:#fff}
+.gallery figcaption{padding:8px 0;color:var(--mut);font-size:14px}
 .gallery figcaption b{color:var(--txt)}
-.lede{color:var(--mut);font-size:19px}
+.lede{color:var(--mut);font-size:18px}
 article.doc pre code{background:none;padding:0}
-article.doc blockquote{border-left:3px solid var(--grn);padding:4px 16px;color:var(--mut);margin:14px 0}
-.crumb{font-size:14px;color:var(--dim);margin:26px 0 0}.crumb a{color:var(--dim)}
-footer{border-top:1px solid var(--line);padding:26px 0 40px;color:var(--dim);font-size:14px}
-footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
-.badge{display:inline-block;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--dim);margin-bottom:10px}
+article.doc blockquote{border-left:3px solid var(--grn);padding:4px 16px;color:var(--mut);margin:16px 0}
+.crumb{font-size:14px;color:var(--dim);margin:24px 0 0}.crumb a{color:var(--mut)}
+footer{border-top:1px solid var(--line);padding:24px 0 40px;color:var(--dim);font-size:14px;margin-top:48px}
+footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
+.badge{display:inline-block;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--amb);font-weight:600;margin-bottom:8px}
+.linktools{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:24px 0 16px}
+.linktools input{flex:1 1 280px;padding:12px 16px;font-size:16px;border-radius:8px;border:1px solid #c9c5ba;background:#fff;color:var(--txt)}
+.linktools input:focus{outline:2px solid var(--focus);outline-offset:1px}
+.linktools select{padding:12px;font-size:15px;border-radius:8px;border:1px solid #c9c5ba;background:#fff;color:var(--txt)}
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 8px}
+.chip{padding:6px 12px;border:1px solid var(--line);border-radius:999px;background:#fff;color:var(--mut);font-size:14px;cursor:pointer;font-family:inherit}
+.chip:hover{border-color:var(--grn);color:var(--txt)}
+.chip.on{background:var(--txt);color:#fff;border-color:var(--txt)}
+.chip .c{color:var(--dim);font-size:12px;margin-left:4px}
+.chip.on .c{color:#cfcabf}
+.count{color:var(--dim);font-size:14px;margin:16px 0 8px}
+.linkrow{display:grid;grid-template-columns:1fr auto;gap:8px 24px;padding:16px 0;border-bottom:1px solid var(--line)}
+.linkrow h3{font-size:16px;font-weight:600}
+.linkrow h3 a{color:var(--txt)}.linkrow h3 a:hover{color:var(--grn)}
+.linkrow p{font-size:14px;color:var(--mut);margin-top:2px;max-width:720px}
+.linkrow .meta{font-size:13px;color:var(--dim);margin-top:6px}
+.linkrow .score{font-size:15px;font-weight:700;color:var(--amb);white-space:nowrap;text-align:right}
+.linkrow .unverified{font-size:13px;color:var(--dim);font-style:italic;white-space:nowrap}
+kbd{background:#efede6;border:1px solid var(--line);border-bottom-width:2px;border-radius:4px;padding:0 6px;font-size:13px;font-family:inherit}
 """
 
 TEMPLATE = """<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
@@ -120,11 +149,11 @@ TEMPLATE = """<!DOCTYPE html><html lang="en"><head><meta charset="utf-8">
 <footer><div class="wrap"><span>Distilled from public talks, posts & docs. For learning — verify before deploying.</span><span>ai-skills-playbook</span></div></footer>
 <script>var ROOT="{root}";</script><script src="{root}assets/search.js"></script>
 <script src="https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.min.js"></script>
-<script>mermaid.initialize({{startOnLoad:true,theme:"dark",securityLevel:"loose"}});</script></body></html>"""
+<script>mermaid.initialize({{startOnLoad:true,theme:"neutral",securityLevel:"loose"}});</script></body></html>"""
 
 SEARCH_JS = """
 (function(){
-var box=document.getElementById("q"),res=document.getElementById("results");
+var box=document.getElementById("q"),res=document.getElementById("results");document.addEventListener("keydown",function(e){if(e.key==="/"&&box&&document.activeElement!==box&&!/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)){e.preventDefault();box.focus();}});
 if(!box||!res)return;
 var IDX=null;
 box.addEventListener("input",function(){
@@ -261,7 +290,12 @@ def main():
     pages = collect()
     page_rels = [rel for rel, _ in pages]
     # nav is built per-page with correct relative root; placeholder replaced in TEMPLATE loop
-    nav_tpl = "".join('<a href="{root}#' + sid + '">' + sname + "</a>" for sid, sname, _ in SECTIONS)
+    nav_tpl = ('<a class="primary" href="{root}p/links/">Links</a>'
+               '<a href="{root}p/github-repos/">GitHub Repos</a>'
+               '<a href="{root}#deep-dives">Deep dives</a>'
+               '<a href="{root}#talks">Talks</a>'
+               '<a href="{root}#categories">Sections</a>'
+               '<a href="{root}p/visual-index/">Visual index</a>')
 
     # copy only images actually referenced by each page
     for rel, full in pages:
@@ -324,6 +358,7 @@ def main():
         rendered[rel] = (title, sid, sname, url)
 
     build_visual_index(nav_tpl, index, rendered)
+    build_links_page(nav_tpl, index)
 
     with open(OUT + "/search.json", "w") as f:
         json.dump(index, f)
@@ -387,13 +422,29 @@ def main():
                   f"<img src='p/{rel_src[3:]}' alt='{htmlmod.escape(alt)}' loading='lazy'>"
                   f"<span>{htmlmod.escape(alt)}</span></a>")
 
-    hero = """<div class="hero"><h1><span class="g">AI</span> Skills <span class="a">Playbook</span></h1>
-<p>Distilled talks, posts and docs on AI engineering — agents, context economics, memory, evals and tooling. Every entry keeps its thesis, key points and sources.</p>
-<div class="searchbox"><input id="q" placeholder="Search the playbook…"></div><div id="results"></div></div>
+    nlinks = 0
+    try:
+        with open(os.path.join(REPO, "links.json")) as f:
+            nlinks = json.load(f).get("count", 0)
+    except Exception:
+        pass
+    dest = (
+        f"<a href='p/links/'><div class='n'>{nlinks} links</div><b>Knowledge repository</b>"
+        "<span>Every tool, repo and site sent in, searchable and sorted by category.</span></a>"
+        "<a href='p/github-repos/'><div class='n'>Scored /10</div><b>GitHub Repos</b>"
+        "<span>Open-source repos scored on remit fit, local-first, maturity and team deploy.</span></a>"
+        "<a href='#deep-dives'><div class='n'>Long-form</div><b>Deep dives</b>"
+        "<span>Dossiers with mechanisms, numbers and local-deploy steps.</span></a>"
+        "<a href='#talks'><div class='n'>AI Engineer</div><b>Talks</b>"
+        "<span>Conference talks distilled with a tokenomics angle.</span></a>")
+    hero = """<div class="hero"><h1>AI Skills Playbook</h1>
+<p>Distilled talks, posts and docs on AI engineering &mdash; agents, context economics, memory, evals and tooling. Search everything, or start with the links repository.</p>
+<div class="searchbox"><input id="q" placeholder="Search pages&hellip;  ( / )" aria-label="Search pages"></div><div id="results"></div></div>
+<h2 class="band">Start here</h2><div class="dest">""" + dest + """</div>
 <h2 class="band">Latest additions</h2><div class="latest">""" + latest + """</div>
 <h2 class="band">Browse by section</h2>
 <div class="cards">""" + cards + """</div>
-<h2 class="band">From the visual index <small><a href="p/visual-index/">all →</a></small></h2>
+<h2 class="band">From the visual index <small><a href="p/visual-index/">all infographics</a></small></h2>
 <div class="vstrip">""" + strip + """</div>
 <h2 class="band">Full index</h2>""" + sec_lists
     home_desc = "Distilled talks, posts and docs on AI engineering — agents, context economics, memory, evals and tooling. Every entry keeps its thesis, key points and sources."
@@ -488,6 +539,104 @@ def build_visual_index(nav_tpl, index, rendered):
                   "u": "p/visual-index/", "x": "all infographics visual gallery"})
 
 
+
+def build_links_page(nav_tpl, index):
+    """Searchable knowledge repository at p/links/ from links.json (repo root)."""
+    src = os.path.join(REPO, "links.json")
+    if not os.path.isfile(src):
+        return
+    with open(src, encoding="utf-8") as f:
+        data = json.load(f)
+    items = data.get("items", [])
+    shutil.copy(src, os.path.join(OUT, "links.json"))
+    cats = []
+    for it in items:
+        if it["category"] not in cats:
+            cats.append(it["category"])
+    payload = json.dumps(items).replace("</", "<\\/")
+    body = (
+        "<div class='crumb'><a href='../../'>Home</a> &middot; Links</div>"
+        "<article class='doc' style='max-width:none'><div class='badge'>Knowledge repository</div>"
+        "<h1>Links</h1>"
+        f"<p class='lede'>{len(items)} tools, repos and sites collected Oct&ndash;Dec 2026, "
+        "organized by category. Search by name, description, tag or source; "
+        "filter by category; sort by name, date or score. Press <kbd>/</kbd> to search, "
+        "<kbd>Esc</kbd> to clear. Items marked <i>link not verified</i> are named in the "
+        "source material but no URL was confirmed &mdash; kept so the name stays findable.</p>"
+        "<div class='linktools'>"
+        "<input id='lq' type='search' placeholder='Search links&hellip;' aria-label='Search links'>"
+        "<select id='lsort' aria-label='Sort links'>"
+        "<option value='name'>Sort: name</option>"
+        "<option value='new'>Sort: newest first</option>"
+        "<option value='score'>Sort: highest score</option>"
+        "<option value='cat'>Sort: category</option></select></div>"
+        "<div class='chips' id='lchips'></div>"
+        "<div class='count' id='lcount' role='status'></div>"
+        "<div id='lrows'></div></article>"
+        "<script>var LINKS=" + payload + ";</script>"
+        "<script>" + LINKS_JS + "</script>")
+    destdir = os.path.join(OUT, "p", "links")
+    os.makedirs(destdir, exist_ok=True)
+    page = TEMPLATE.format(title="Links - knowledge repository", root="../../",
+                           nav=nav_tpl.format(root="../../"), body=body,
+                           desc=f"{len(items)} AI tools, repos and sites, searchable and organized by category.")
+    with open(os.path.join(destdir, "index.html"), "w", encoding="utf-8") as f:
+        f.write(page)
+    index.append({"t": "Links - knowledge repository", "s": "Links",
+                  "u": "p/links/", "x": "searchable links tools repos sites " + " ".join(cats)})
+
+
+LINKS_JS = r"""
+(function(){
+var q=document.getElementById('lq'),sort=document.getElementById('lsort'),
+    chips=document.getElementById('lchips'),rows=document.getElementById('lrows'),
+    count=document.getElementById('lcount'),cat='All';
+var cats=['All'];LINKS.forEach(function(x){if(cats.indexOf(x.category)<0)cats.push(x.category);});
+function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+function catCount(c){return c==='All'?LINKS.length:LINKS.filter(function(x){return x.category===c;}).length;}
+chips.innerHTML=cats.map(function(c){
+  return '<button class="chip'+(c===cat?' on':'')+'" data-cat="'+esc(c)+'">'+esc(c)+'<span class="c">'+catCount(c)+'</span></button>';
+}).join('');
+chips.addEventListener('click',function(e){
+  var b=e.target.closest('.chip');if(!b)return;cat=b.getAttribute('data-cat');
+  chips.querySelectorAll('.chip').forEach(function(x){x.classList.toggle('on',x===b);});
+  render();
+});
+function render(){
+  var needle=q.value.trim().toLowerCase();
+  var out=LINKS.filter(function(x){
+    if(cat!=='All'&&x.category!==cat)return false;
+    if(!needle)return true;
+    var hay=(x.name+' '+x.desc+' '+x.category+' '+(x.source||'')+' '+((x.tags||[]).join(' '))).toLowerCase();
+    return needle.split(/\s+/).every(function(w){return hay.indexOf(w)>=0;});
+  });
+  var mode=sort.value;
+  out.sort(function(a,b){
+    if(mode==='new')return String(b.date||'').localeCompare(String(a.date||''))||a.name.localeCompare(b.name);
+    if(mode==='score')return ((b.score==null?-1:b.score)-(a.score==null?-1:a.score))||a.name.localeCompare(b.name);
+    if(mode==='cat')return a.category.localeCompare(b.category)||a.name.localeCompare(b.name);
+    return a.name.localeCompare(b.name);
+  });
+  count.textContent=out.length+' of '+LINKS.length+' links'+(cat!=='All'?' in '+cat:'');
+  rows.innerHTML=out.map(function(x){
+    var title=x.url?'<a href="'+esc(x.url)+'" target="_blank" rel="noopener">'+esc(x.name)+'</a>':esc(x.name);
+    var meta=[x.category,x.source,x.date].filter(Boolean).map(esc).join(' &middot; ');
+    var right=x.score!=null?'<div class="score">'+x.score+'/10</div>':(x.url?'':'<div class="unverified">link not verified</div>');
+    return '<div class="linkrow"><div><h3>'+title+'</h3><p>'+esc(x.desc)+'</p><div class="meta">'+meta+'</div></div>'+right+'</div>';
+  }).join('')||'<p class="count">No links match. Clear the search or pick another category.</p>';
+}
+q.addEventListener('input',render);sort.addEventListener('change',render);
+document.addEventListener('keydown',function(e){
+  if(e.key==='/'&&document.activeElement!==q&&!/INPUT|TEXTAREA|SELECT/.test(document.activeElement.tagName)){e.preventDefault();q.focus();}
+  if(e.key==='Escape'&&document.activeElement===q){q.value='';render();}
+});
+var params=new URLSearchParams(location.search);
+if(params.get('q'))q.value=params.get('q');
+render();
+})();
+"""
+
+
 def blurb(sid):
     return {
         "start": "The fastest on-ramp: tokenomics, cross-item patterns, and what this collection is.",
@@ -496,7 +645,7 @@ def blurb(sid):
         "maps": "What's local vs cloud, in the bensimon.dev visual language.",
         "categories": "Distilled Instagram reels and X bookmarks, organized by topic.",
         "resources": "Reusable templates and project setups.",
-        "repos": "36 open-source repos scored /10 on his tokenomics remit — routing, RAG, memory, evals.",
+        "repos": "Open-source repos scored /10 on remit fit, local-first, maturity and team deploy.",
     }.get(sid, "")
 
 
