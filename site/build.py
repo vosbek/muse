@@ -36,7 +36,7 @@ header.top .wrap{display:flex;align-items:center;gap:32px;padding-top:16px;paddi
 .brand{font-weight:700;font-size:17px;color:var(--txt);white-space:nowrap;letter-spacing:-.2px}.brand b{color:var(--grn)}
 nav.main{display:flex;gap:24px;flex-wrap:wrap;font-size:15px}
 nav.main a{color:var(--mut)}nav.main a:hover{color:var(--txt);text-decoration:none}
-nav.main a.primary{color:var(--txt);font-weight:600}
+nav.main a.active{color:var(--txt);font-weight:600}
 .hero{padding:56px 0 8px;max-width:760px}
 .hero h1{font-size:40px;line-height:1.15;color:var(--txt);letter-spacing:-.8px;font-weight:700}
 .hero p{color:var(--mut);font-size:18px;margin-top:16px;max-width:640px}
@@ -126,13 +126,15 @@ footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
 .chip .c{color:var(--dim);font-size:12px;margin-left:4px}
 .chip.on .c{color:#cfcabf}
 .count{color:var(--dim);font-size:14px;margin:16px 0 8px}
-.linkrow{display:grid;grid-template-columns:1fr auto;gap:8px 24px;padding:16px 0;border-bottom:1px solid var(--line)}
-.linkrow h3{font-size:16px;font-weight:600}
-.linkrow h3 a{color:var(--txt)}.linkrow h3 a:hover{color:var(--grn)}
+.linkrow{padding:16px 0;border-bottom:1px solid var(--line)}
+.linkhead{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.linkrow h3{font-size:16px;font-weight:600;color:var(--txt)}
+.linkrow h3 a{color:var(--grn);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.linkrow h3 a:hover{text-decoration-thickness:2px}
 .linkrow p{font-size:14px;color:var(--mut);margin-top:2px;max-width:720px}
-.linkrow .meta{font-size:13px;color:var(--dim);margin-top:6px}
-.linkrow .score{font-size:15px;font-weight:700;color:var(--amb);white-space:nowrap;text-align:right}
-.linkrow .unverified{font-size:13px;color:var(--dim);font-style:italic;white-space:nowrap}
+.linkrow .meta{font-size:13px;color:var(--mut);margin-top:6px}
+.linkrow .score{font-size:15px;font-weight:700;color:var(--amb);white-space:nowrap}
+.linkrow .unverified{font-size:13px;color:var(--mut);font-style:italic;white-space:nowrap}
 kbd{background:#efede6;border:1px solid var(--line);border-bottom-width:2px;border-radius:4px;padding:0 6px;font-size:13px;font-family:inherit}
 """
 
@@ -278,6 +280,22 @@ def out_url(rel):
     return "p/" + noext + "/"
 
 
+def plural(n, singular, plural_form=None):
+    """'1 page' / '2 pages' — count with correctly singularized noun."""
+    return f"{n} {singular if n == 1 else (plural_form or singular + 's')}"
+
+
+def nav_html(root, active=None):
+    """Main nav; the active (bold) state applies only to the current page."""
+    links_attrs = ' class="active" aria-current="page"' if active == "links" else ""
+    return (f'<a{links_attrs} href="{root}p/links/">Links</a>'
+            f'<a href="{root}p/github-repos/">GitHub Repos</a>'
+            f'<a href="{root}#deep-dives">Deep dives</a>'
+            f'<a href="{root}#talks">Talks</a>'
+            f'<a href="{root}#categories">Sections</a>'
+            f'<a href="{root}p/visual-index/">Visual index</a>')
+
+
 def main():
     if os.path.exists(OUT):
         shutil.rmtree(OUT)
@@ -289,14 +307,6 @@ def main():
 
     pages = collect()
     page_rels = [rel for rel, _ in pages]
-    # nav is built per-page with correct relative root; placeholder replaced in TEMPLATE loop
-    nav_tpl = ('<a class="primary" href="{root}p/links/">Links</a>'
-               '<a href="{root}p/github-repos/">GitHub Repos</a>'
-               '<a href="{root}#deep-dives">Deep dives</a>'
-               '<a href="{root}#talks">Talks</a>'
-               '<a href="{root}#categories">Sections</a>'
-               '<a href="{root}p/visual-index/">Visual index</a>')
-
     # copy only images actually referenced by each page
     for rel, full in pages:
         with open(full, encoding="utf-8") as f:
@@ -349,7 +359,7 @@ def main():
         text = re.sub(r"<[^>]+>", " ", html)
         text = re.sub(r"\s+", " ", text).strip()
         desc = htmlmod.escape(text[:157].rsplit(" ", 1)[0] + "…" if len(text) > 160 else text)
-        page = TEMPLATE.format(title=title, root=root, nav=nav_tpl.format(root=root), body=body, desc=desc)
+        page = TEMPLATE.format(title=title, root=root, nav=nav_html(root), body=body, desc=desc)
         dest = os.path.join(OUT, url, "index.html")
         os.makedirs(os.path.dirname(dest), exist_ok=True)
         with open(dest, "w", encoding="utf-8") as f:
@@ -357,8 +367,8 @@ def main():
         index.append({"t": title, "s": sname, "u": url, "x": text[:600]})
         rendered[rel] = (title, sid, sname, url)
 
-    build_visual_index(nav_tpl, index, rendered)
-    build_links_page(nav_tpl, index)
+    build_visual_index(index, rendered)
+    build_links_page(index)
 
     with open(OUT + "/search.json", "w") as f:
         json.dump(index, f)
@@ -399,9 +409,9 @@ def main():
         preview = "".join(
             f"<li><a href='{u}'>{htmlmod.escape(t)}</a></li>" for mt, t, u in items[:3])
         cards += (f"<div class='card'><h3><a href='#{sid}'>{sname}</a></h3>"
-                  f"<p class='n'>{len(items)} pages</p><p>{blurb(sid)}</p>"
+                  f"<p class='n'>{plural(len(items), 'page')}</p><p>{blurb(sid)}</p>"
                   f"<ul class='card-preview'>{preview}</ul>"
-                  f"<p class='more'><a href='#{sid}'>All {len(items)} pages →</a></p></div>")
+                  f"<p class='more'><a href='#{sid}'>All {plural(len(items), 'page')} →</a></p></div>")
         full = sorted([(t, u) for _, t, u in items],
                       key=lambda x: (0 if "readme" in x[1].lower() or x[1].endswith("/ai-engineer-talks/") else 1, x[0]))
         lis = "".join(f"<li><a href='{u}'>{htmlmod.escape(t)}</a></li>" for t, u in full)
@@ -429,7 +439,7 @@ def main():
     except Exception:
         pass
     dest = (
-        f"<a href='p/links/'><div class='n'>{nlinks} links</div><b>Knowledge repository</b>"
+        f"<a href='p/links/'><div class='n'>{plural(nlinks, 'link')}</div><b>Knowledge repository</b>"
         "<span>Every tool, repo and site sent in, searchable and sorted by category.</span></a>"
         "<a href='p/github-repos/'><div class='n'>Scored /10</div><b>GitHub Repos</b>"
         "<span>Open-source repos scored on remit fit, local-first, maturity and team deploy.</span></a>"
@@ -448,7 +458,7 @@ def main():
 <div class="vstrip">""" + strip + """</div>
 <h2 class="band">Full index</h2>""" + sec_lists
     home_desc = "Distilled talks, posts and docs on AI engineering — agents, context economics, memory, evals and tooling. Every entry keeps its thesis, key points and sources."
-    home = TEMPLATE.format(title="Home", root="", nav=nav_tpl.format(root=""), body=hero, desc=home_desc)
+    home = TEMPLATE.format(title="Home", root="", nav=nav_html(""), body=hero, desc=home_desc)
     with open(OUT + "/index.html", "w") as f:
         f.write(home)
 
@@ -462,7 +472,7 @@ def main():
     with open(OUT + "/sitemap.xml", "w", encoding="utf-8") as f:
         f.write("\n".join(sm))
     # search.js needs ROOT var per depth; patch: use relative fetch
-    print(f"built {len(pages)} pages -> {OUT}")
+    print(f"built {plural(len(pages), 'page')} -> {OUT}")
 
 
 def scan_figures(rendered):
@@ -499,7 +509,7 @@ def scan_figures(rendered):
     return groups
 
 
-def build_visual_index(nav_tpl, index, rendered):
+def build_visual_index(index, rendered):
     """Gallery page: every infographic across the playbook, each linking to its page.
 
     Auto-generated by scanning the built pages for <img> tags, so it never goes
@@ -531,7 +541,7 @@ def build_visual_index(nav_tpl, index, rendered):
             f"Tap one to open its page.</p>"
             + "".join(body_parts) + "</article>")
     page = TEMPLATE.format(title="Visual index", root="../../",
-                           nav=nav_tpl.format(root="../../"), body=body,
+                           nav=nav_html("../../"), body=body,
                            desc="Every infographic in the AI Skills Playbook, full-size. Browse all diagrams and result cards by section.")
     with open(os.path.join(destdir, "index.html"), "w", encoding="utf-8") as f:
         f.write(page)
@@ -540,7 +550,7 @@ def build_visual_index(nav_tpl, index, rendered):
 
 
 
-def build_links_page(nav_tpl, index):
+def build_links_page(index):
     """Searchable knowledge repository at p/links/ from links.json (repo root)."""
     src = os.path.join(REPO, "links.json")
     if not os.path.isfile(src):
@@ -578,7 +588,7 @@ def build_links_page(nav_tpl, index):
     destdir = os.path.join(OUT, "p", "links")
     os.makedirs(destdir, exist_ok=True)
     page = TEMPLATE.format(title="Links - knowledge repository", root="../../",
-                           nav=nav_tpl.format(root="../../"), body=body,
+                           nav=nav_html("../../", active="links"), body=body,
                            desc=f"{len(items)} AI tools, repos and sites, searchable and organized by category.")
     with open(os.path.join(destdir, "index.html"), "w", encoding="utf-8") as f:
         f.write(page)
@@ -617,12 +627,12 @@ function render(){
     if(mode==='cat')return a.category.localeCompare(b.category)||a.name.localeCompare(b.name);
     return a.name.localeCompare(b.name);
   });
-  count.textContent=out.length+' of '+LINKS.length+' links'+(cat!=='All'?' in '+cat:'');
+  count.textContent=out.length+' of '+LINKS.length+(LINKS.length===1?' link':' links')+(cat!=='All'?' in '+cat:'');
   rows.innerHTML=out.map(function(x){
     var title=x.url?'<a href="'+esc(x.url)+'" target="_blank" rel="noopener">'+esc(x.name)+'</a>':esc(x.name);
     var meta=[x.category,x.source,x.date].filter(Boolean).map(esc).join(' &middot; ');
-    var right=x.score!=null?'<div class="score">'+x.score+'/10</div>':(x.url?'':'<div class="unverified">link not verified</div>');
-    return '<div class="linkrow"><div><h3>'+title+'</h3><p>'+esc(x.desc)+'</p><div class="meta">'+meta+'</div></div>'+right+'</div>';
+    var badge=x.score!=null?'<span class="score">'+x.score+'/10</span>':(x.url?'':'<span class="unverified">link not verified</span>');
+    return '<div class="linkrow"><div class="linkhead"><h3>'+title+'</h3>'+badge+'</div><p>'+esc(x.desc)+'</p><div class="meta">'+meta+'</div></div>';
   }).join('')||'<p class="count">No links match. Clear the search or pick another category.</p>';
 }
 q.addEventListener('input',render);sort.addEventListener('change',render);

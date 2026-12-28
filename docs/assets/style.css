@@ -9,7 +9,7 @@ header.top .wrap{display:flex;align-items:center;gap:32px;padding-top:16px;paddi
 .brand{font-weight:700;font-size:17px;color:var(--txt);white-space:nowrap;letter-spacing:-.2px}.brand b{color:var(--grn)}
 nav.main{display:flex;gap:24px;flex-wrap:wrap;font-size:15px}
 nav.main a{color:var(--mut)}nav.main a:hover{color:var(--txt);text-decoration:none}
-nav.main a.primary{color:var(--txt);font-weight:600}
+nav.main a.active{color:var(--txt);font-weight:600}
 .hero{padding:56px 0 8px;max-width:760px}
 .hero h1{font-size:40px;line-height:1.15;color:var(--txt);letter-spacing:-.8px;font-weight:700}
 .hero p{color:var(--mut);font-size:18px;margin-top:16px;max-width:640px}
@@ -99,11 +99,13 @@ footer .wrap{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap}
 .chip .c{color:var(--dim);font-size:12px;margin-left:4px}
 .chip.on .c{color:#cfcabf}
 .count{color:var(--dim);font-size:14px;margin:16px 0 8px}
-.linkrow{display:grid;grid-template-columns:1fr auto;gap:8px 24px;padding:16px 0;border-bottom:1px solid var(--line)}
-.linkrow h3{font-size:16px;font-weight:600}
-.linkrow h3 a{color:var(--txt)}.linkrow h3 a:hover{color:var(--grn)}
+.linkrow{padding:16px 0;border-bottom:1px solid var(--line)}
+.linkhead{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.linkrow h3{font-size:16px;font-weight:600;color:var(--txt)}
+.linkrow h3 a{color:var(--grn);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.linkrow h3 a:hover{text-decoration-thickness:2px}
 .linkrow p{font-size:14px;color:var(--mut);margin-top:2px;max-width:720px}
-.linkrow .meta{font-size:13px;color:var(--dim);margin-top:6px}
-.linkrow .score{font-size:15px;font-weight:700;color:var(--amb);white-space:nowrap;text-align:right}
-.linkrow .unverified{font-size:13px;color:var(--dim);font-style:italic;white-space:nowrap}
+.linkrow .meta{font-size:13px;color:var(--mut);margin-top:6px}
+.linkrow .score{font-size:15px;font-weight:700;color:var(--amb);white-space:nowrap}
+.linkrow .unverified{font-size:13px;color:var(--mut);font-style:italic;white-space:nowrap}
 kbd{background:#efede6;border:1px solid var(--line);border-bottom-width:2px;border-radius:4px;padding:0 6px;font-size:13px;font-family:inherit}
